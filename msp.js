@@ -232,12 +232,23 @@
   }
   // ---------------- Tests ----------------
   function testsList() { const by = {}; for (const [k, t] of Object.entries(M.TESTS)) (by[t.cat] ||= []).push([k, t]);
-    return `${back("#/msp", "MSP")}<section class="card"><h2>🧪 Tests et échelles</h2><p class="small">Pour chaque test : but, déroulement, cotation, quand il est positif, ce qu'il évalue, et un lien de recherche vidéo.</p></section>${Object.entries(by).map(([c, L]) => `<section class="card"><h3>${esc(c)}</h3>${L.map(([k, t]) => `<a class="mrow" href="#/msp/test/${k}">${esc(t.nom)} <span class="go">›</span></a>`).join("")}</section>`).join("")}`; }
+    return `${back("#/msp", "MSP")}<section class="card"><h2>🧪 Tests et échelles</h2><p class="small">🎨 = test dessiné au cabinet du kiné (plusieurs vues, résultats possibles, « Que conclus-tu ? »). Pour chaque test : but, déroulement, cotation, quand il est positif, ce qu'il évalue, et un lien de recherche vidéo.</p></section>${Object.entries(by).map(([c, L]) => `<section class="card"><h3>${esc(c)}</h3>${L.map(([k, t]) => `<a class="mrow" href="#/msp/test/${k}">${window.KINE_MSP && KINE_MSP(k) ? "🎨 " : ""}${esc(t.nom)} <span class="go">›</span></a>`).join("")}</section>`).join("")}`; }
   function testView(k) { const t = M.TESTS[k]; if (!t) return `<div class="card">Test inconnu.</div>`;
     const pics = [...(t.img || []).map(k => mimg(k, "📷 " + capOf(k))), ...(t.ctx || []).map(k => mimg(k, "📑 Contexte : " + capOf(k)))];
-    return `${back("#/msp/tests", "Tests")}<section class="card"><h2>${esc(t.nom)}</h2>${pics.length ? `<div class="mslides">${pics.join("")}</div>` : ""}<p><b>But</b> : ${esc(t.but)}</p><p><b>Déroulement</b> : ${esc(t.deroul)}</p><p><b>Cotation</b> : ${esc(t.cot)}</p><p><b>Positif / interprétation</b> : ${esc(t.positif)}</p><p><b>Ce qu'il évalue</b> : ${esc(t.diag)}</p>${t.se || t.sp ? `<p class="tip"><b>Sensibilité</b> : ${esc(t.se || "n.c.")} · <b>Spécificité</b> : ${esc(t.sp || "n.c.")}</p>` : ""}<p><b>Inclure / exclure</b> : ${esc(t.incl)}</p>
-      <p><a href="${t.video}" target="_blank" rel="noopener">▶ Rechercher la vidéo (YouTube, Physiotutors…)</a> <span class="small">· lien de recherche : choisis une vidéo d'une source fiable (Physiotutors, FullPhysio).</span></p>${srcList(t.src)}
+    return `${back("#/msp/tests", "Tests")}${cabinet(k)}<section class="card">${window.KINE_MSP && KINE_MSP(k) ? "<h3>📋 La fiche du test</h3>" : `<h2>${esc(t.nom)}</h2>`}${pics.length ? `<div class="mslides">${pics.join("")}</div>` : ""}<p><b>But</b> : ${esc(t.but)}</p><p><b>Déroulement</b> : ${esc(t.deroul)}</p><p><b>Cotation</b> : ${esc(t.cot)}</p><p><b>Positif / interprétation</b> : ${esc(t.positif)}</p><p><b>Ce qu'il évalue</b> : ${esc(t.diag)}</p>${t.se || t.sp ? `<p class="tip"><b>Sensibilité</b> : ${esc(t.se || "n.c.")} · <b>Spécificité</b> : ${esc(t.sp || "n.c.")}</p>` : ""}<p><b>Inclure / exclure</b> : ${esc(t.incl)}</p>
+      ${(() => { const dv = window.KINE_VIDEO_MSP && KINE_VIDEO_MSP(k); return dv ? `<p><a href="${dv}" target="_blank" rel="noopener">▶ Voir la vidéo du test (Physiotutors)</a> <span class="small">· <a href="${t.video}" target="_blank" rel="noopener">autres vidéos</a></span></p>` : `<p><a href="${t.video}" target="_blank" rel="noopener">▶ Rechercher la vidéo (YouTube, Physiotutors…)</a> <span class="small">· lien de recherche : choisis une vidéo d'une source fiable (Physiotutors, FullPhysio).</span></p>`; })()}${srcList(t.src)}
       <div class="actions"><button class="primary" data-act="mspTestQ" data-t="${k}">✅ Me tester sur ce test</button><a class="btn" href="#/msp/cx/t/${k}">📖 Ce que disent tes cours</a></div></section>`; }
+  // ---------- Cabinet du kiné : schémas du test (plusieurs vues), résultats possibles, « Que conclus-tu ? » (cabinet-kine.js) ----------
+  const KQ = {};
+  function cabinet(k) {
+    const S = window.KINE_MSP && KINE_MSP(k); if (!S) return "";
+    const st = KQ[k] || { sel: [], done: false }, fig = ([svg, cap]) => `<figure class="kfig">${svg}<figcaption>${esc(cap)}</figcaption></figure>`;
+    return `<section class="card kcab"><h2>${esc(M.TESTS[k].nom)}</h2><h3>🎨 Au cabinet : comment on le fait</h3><div class="kgrid">${S.views.map(fig).join("")}</div>
+      ${S.res && S.res.length ? `<h3>🔍 Ce que tu peux observer</h3><div class="kgrid">${S.res.map(([l, svg]) => fig([svg, "Résultat " + l])).join("")}</div>` : ""}
+      ${S.q ? `<h3>🤔 ${esc(S.q.t)}</h3><p class="small">Plusieurs réponses possibles : coche, puis vérifie.</p><div class="kq">${S.q.o.map((o, j) => { const on = st.sel.includes(j), ok = S.q.ok.includes(j); return `<button class="kopt ${on ? "on" : ""} ${st.done ? (ok ? "good" : on ? "bad" : "") : ""}" data-act="kSel" data-t="${k}" data-j="${j}">${st.done ? (ok ? "✅ " : on ? "❌ " : "") : on ? "☑️ " : "⬜ "}${esc(o)}</button>`; }).join("")}</div>
+        <div class="actions">${st.done ? `<button class="sm" data-act="kReset" data-t="${k}">Recommencer</button>` : `<button class="primary" data-act="kOk" data-t="${k}" ${st.sel.length ? "" : "disabled"}>Vérifier</button>`}</div>` : ""}
+      ${S.tip ? `<p class="ktip">💡 ${esc(S.tip)}</p>` : ""}<p class="small">Dessins faits d'après tes cours ; la fiche complète et ses sources sont juste en dessous.</p></section>`;
+  }
   // QCM automatique sur un test : déroulement, positivité, ce qu'il évalue
   function testQuiz(k) { const t = M.TESTS[k], others = Object.entries(M.TESTS).filter(([x]) => x !== k);
     const pick = f => shuffle2(others.map(([, o]) => o[f]).filter(v => v && v !== t[f] && v !== "—")).slice(0, 3);
@@ -465,6 +476,9 @@
     mspCasNext: () => { if (!CAS) return; CAS.step++; CAS.pick = []; CAS.done = false; render(); window.scrollTo(0, 0); },
     mspCasReset: () => { if (CAS) { CAS.step = 0; CAS.pick = []; CAS.done = false; CAS.sc = []; } if (EX) EX = null; render(); },
     mspTestQ: el => testQuiz(el.dataset.t),
+    kSel: el => { const id = el.dataset.t, st = KQ[id] ||= { sel: [], done: false }; if (st.done) return; const j = +el.dataset.j; st.sel = st.sel.includes(j) ? st.sel.filter(x => x !== j) : [...st.sel, j]; render(); },
+    kOk: el => { const st = KQ[el.dataset.t]; if (st && st.sel.length) { st.done = true; render(); } },
+    kReset: el => { KQ[el.dataset.t] = { sel: [], done: false }; render(); },
     mspAtReset: () => { AT = { douleurs: [], cicatrices: [], oedeme: [], escarre: [] }; render(); },
     mspAtDel: el => { const L = AT[el.dataset.k] || []; L.splice(+el.dataset.i, 1); render(); },
     mspAtScar: () => { (AT.cicatrices ||= []).push({ zone: $("#mscZ").value, recent: $("#mscR").checked, horiz: $("#mscH").checked }); render(); },
