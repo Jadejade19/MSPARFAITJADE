@@ -29,7 +29,6 @@ function sharedAdd(good) {
 
 const PACKS = {};
 function loadPack(p) {
-  if (window.pkWants && pkWants(p)) return PACKS[p] || (PACKS[p] = pkLoad(p).catch(e => { delete PACKS[p]; throw e; }));
   return PACKS[p] || (PACKS[p] = new Promise((res, rej) => {
     const s = document.createElement("script"); s.src = p + ".js";
     s.onload = res; s.onerror = () => { delete PACKS[p]; rej(new Error("fichier indisponible : " + p)); };
@@ -49,7 +48,7 @@ function render() {
     else if (window.MSPV) { const v = MSPV.view(r.slice(1)); title = v.title || title; html = v.html; }
     else html = BOOT_ERR ? `<section class="card"><p class="warn">${esc(BOOT_ERR)}</p></section>` : `<div class="card">Chargement des fiches, QCM et cas… <span class="small">(il faut une connexion internet la première fois)</span></div>`;
   } catch (e) { console.error(e); html = `<div class="card">Erreur : ${esc(e.message)} <a href="#/msp">Accueil</a></div>`; }
-  $("#app").innerHTML = window.pkFix ? pkFix(html) : html; if (window.pkHydrate) pkHydrate(); $("#title").textContent = title;
+  $("#app").innerHTML = html; $("#title").textContent = title;
   document.querySelectorAll(".bottom-nav a").forEach(a => a.classList.toggle("active", a.dataset.n === (r[0] === "reglages" ? "reglages" : r[1] === "pathos" ? "pathos" : r[1] === "protocoles" ? "protocoles" : r[1] === "mix" ? "mix" : !r[1] ? "msp" : "")));
   LAST = location.hash; window.scrollTo(0, same ? y : 0);
 }
@@ -91,7 +90,7 @@ window.addEventListener("hashchange", render);
 // Chargement : données (3 gros fichiers, dans l'ordre), puis vues, puis compléments
 (function boot() {
   render();
-  ["msp-donnees-1", "msp-donnees-2", "msp-donnees-3", "msp", "msp-plus"].reduce((p, f) => p.then(() => loadPack(f)), Promise.resolve())
+  ["msp-donnees-1", "msp-donnees-2", "msp-donnees-3", "msp", "msp-plus", "msp-fullphysio-sport", "msp-fullphysio"].reduce((p, f) => p.then(() => loadPack(f)), Promise.resolve())
     .then(render).catch(e => { BOOT_ERR = "L'appli n'a pas pu se charger (" + e.message + "). Vérifie ta connexion internet puis recharge la page."; render(); });
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
