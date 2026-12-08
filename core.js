@@ -91,7 +91,7 @@ window.addEventListener("hashchange", render);
 // Chargement : données (3 gros fichiers, dans l'ordre), puis vues, puis compléments
 (function boot() {
   render();
-  ["msp-donnees-1", "msp-donnees-2", "msp-donnees-3", "msp", "msp-plus", "msp-fullphysio-sport", "msp-fullphysio"].reduce((p, f) => p.then(() => loadPack(f)), Promise.resolve())
+  ["msp-donnees-1", "msp-donnees-2", "msp-donnees-3", "msp", "msp-plus", "msp-fullphysio-sport", "msp-fullphysio", "msp-cabinet"].reduce((p, f) => p.then(() => loadPack(f)), Promise.resolve())
     .then(render).catch(e => { BOOT_ERR = "L'appli n'a pas pu se charger (" + e.message + "). Vérifie ta connexion internet puis recharge la page."; render(); });
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();

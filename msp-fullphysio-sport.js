@@ -152,7 +152,7 @@ window.MSPFP.cats = {
     ],
     remarques: [
       { t: "Anti-inflammatoires : « preuve forte » ou « à éviter » ?", d: "Ton chapitre « Traitement : niveaux de preuve » (Doherty) classe les AINS en preuve forte pour la douleur de l'entorse aiguë. Fullphysio (PEACE & LOVE, Dubois et Esculier 2020) recommande de les éviter en phase aiguë, et ta fiche Déchirure dit la même chose. Ce n'est pas la même question (efficacité sur la douleur contre effet sur la cicatrisation), mais à l'oral, précise laquelle tu cites." },
-      { t: "Glace : 10 min ou 15-20 min ?", d: "Fullphysio se contredit d'un chapitre à l'autre : « glaçage 10 min maximum, seulement si la douleur est forte, 2-3 jours » puis « 5 à 10 premiers jours : glaçage 15-20 min, 4 à 6 fois par jour ». Retiens le message commun : le froid soulage mais n'accélère pas la guérison. Vérifie ce que tes profs attendent." }
+      { t: "Glace dans l'entorse aiguë : 10 min ou 15-20 min ?", d: "Cette remarque ne concerne que l'<b>entorse de cheville aiguë</b> : la place de la glace dépend de chaque pathologie (voir tes cours pour chacune). Dans le module cheville, Fullphysio se contredit d'un chapitre à l'autre : « glaçage 10 min maximum, seulement si la douleur est forte, 2-3 jours » puis « 5 à 10 premiers jours : glaçage 15-20 min, 4 à 6 fois par jour ». Pour l'entorse, garde la durée et la fréquence données par tes profs." }
     ]
   };
 
@@ -547,4 +547,517 @@ window.MSPFP.cats = {
       { t: "Fullphysio se contredit sur le pronostic", d: "Le module fémoro-patellaire dit qu'une tendinopathie patellaire s'améliore souvent « sans rien faire » en un an. Le module tendinopathie patellaire dit l'inverse : pas de guérison spontanée en 12-16 semaines, 45 % seulement rétablis à 1 an. Retiens le module spécialisé (plus récent et sourcé)." }
     );
   })(FP.fiches.omi_tendi);
+  // ---------------------------------------------------------------------------------
+  // MTSS (« périostite tibiale ») : module Fullphysio lu en entier le 08/12/2026
+  // ---------------------------------------------------------------------------------
+  FP.fiches.sp_mtss = {
+    modules: [{ t: "Module « Syndrome de stress tibial médial (MTSS) »", url: FPM + "831bac21-ca77-47c4-9569-bedb27327d84", maj: "lu en entier le 08/12/2026 (16 chapitres ; le chapitre « Exemples d'exercices » est une vidéo)" }],
+    intro: "Ta fiche de cours vient de la présentation du 19/11/2026. Le module Fullphysio ajoute : les <b>deux modèles</b> du MTSS (stress osseux ou traction des fascias), les études de dissection et d'élastographie, la démarche diagnostique de Winters, des chiffres sur le <b>test de saut</b> et la longueur de la zone douloureuse face à la fracture de fatigue, le <b>score MTSS</b> et le <b>test de course sur tapis</b>, une batterie de tests chiffrée, puis le traitement (QSM, technique de course, chaussures minimalistes, renforcement, entraînement neuromusculaire) et les preuves sur la glace, le taping, les bas de compression, les ondes de choc, les injections et la chirurgie.",
+    blocs: [
+      { titre: "1. Définition et épidémiologie", html: `<ul><li>Douleur sur les <b>deux tiers inférieurs du bord postéro-médial du tibia</b>, à la jonction périoste-fascia. Au début, elle apparaît en début d'effort puis disparaît ; plus tard, elle persiste pendant tout l'effort.</li>
+<li>Cause incertaine : on le considère comme un <b>syndrome douloureux clinique</b> (Winters).</li>
+<li>Prévalence : <b>13,6 à 20 %</b> des coureurs (Naderi 2020). Blessure la plus fréquente du coureur récréatif : <b>16 %</b> des blessures de course (Mulvad 2018).</li>
+<li>9,5 % de toutes les blessures musculosquelettiques et 60 % des blessures du membre inférieur chez l'athlète (Ohya 2017, Orava 1979).</li>
+<li>Recrues militaires : 7,9 à 35 % (Bliekendaal 2018, Garnock 2018) ; 35 % chez les recrues navales (Edama 2017).</li>
+<li>Kakouris 2021 : dans le top 5 des incidences chez les non-ultramarathoniens (Achille, MTSS, fémoro-patellaire, fasciite plantaire, entorse de cheville).</li>
+<li>Les <b>sprinteurs</b> signalent plus de symptômes que les coureurs d'endurance (Balsamo 2021).</li></ul>` },
+      { titre: "2. Pronostic et récidive", html: `<ul><li>Temps moyen de récupération : <b>72 jours</b> (Nielsen 2014) et <b>70 jours</b> (Mulvad 2018). Chez Mulvad, « récupéré » = plus aucune douleur, puis au moins 3 semaines sans douleur.</li>
+<li>Seul essai contrôlé randomisé chez des coureurs de loisir (Moen 2012) : en moyenne <b>6 mois</b> pour courir 18 min d'affilée dehors, à une vitesse où parler devient difficile, avec une EVA &lt; 4/10.</li>
+<li>Revue systématique (Menéndez 2020) : <b>16 à 18 semaines</b> chez le débutant et le coureur récréatif.</li>
+<li>Les définitions de la « récupération » varient beaucoup d'une étude à l'autre.</li>
+<li>Récidive : <b>20 à 32 %</b> (Garnock 2018).</li>
+<li>Attentes du patient : jusqu'à 90 jours pour courir 20 min à intensité modérée avec une douleur minimale (Moen 2012, 2014). Expérience clinique (Winters 2019) : <b>9 à 12 mois</b> si la douleur dure depuis plus de 3 mois.</li></ul>` },
+      { titre: "3. Facteurs de risque", html: `<p><b>Extrinsèques</b> (surtout liés à l'exercice) :</p><ul><li>Dubois 2021 : deux causes principales. D'une part un <b>changement</b> de chaussures, de surface ou de technique de course. D'autre part une surcharge de la chaîne postérieure par une activité inhabituelle <b>sur la pointe des pieds</b>.</li>
+<li>Semelles orthopédiques : rôle controversé. Elles pourraient déconditionner les muscles du pied (Newman 2013). Des semelles anti-pronation inadaptées pourraient aggraver le risque (Dubois 2019).</li>
+<li>Durée de pratique : résultats contradictoires. Pour Reinking 2017 (méta-analyse), ni les années d'expérience ni le kilométrage ne sont des facteurs significatifs. Hubbard 2009 et Lee 2009 concluent l'inverse.</li>
+<li><b>Antécédent de MTSS</b> : facteur majeur de récidive (Newman 2013, Bliekendaal 2018), peut-être parce que l'os cicatrise lentement.</li>
+<li>Antécédent de <b>toute blessure de course</b> : OR groupé 2,181 (Reinking 2017).</li></ul>
+<p><b>Intrinsèques :</b></p><ul><li><b>IMC</b> : risque accru au-delà de 20,2 (Moen 2009), OR 2,29 (Bliekendaal 2018). L'IMC ne distingue pas la masse grasse de la masse maigre.</li>
+<li><b>Sexe féminin</b> : risque × 2,35 à 3,14 (Reinking 2017, Newman 2013, Bliekendaal 2018). Hypothèses : cinématique de course, densité osseuse plus faible (troubles menstruels).</li>
+<li><b>Chute du naviculaire</b> : plus grande chez les athlètes avec MTSS (Reinking 2017, Hamstra-Wright 2015), avec des résultats parfois incohérents.</li>
+<li>Amplitudes : plus de rotation externe de hanche liée au risque ; données sur la flexion dorsale peu claires (Becker 2017).</li>
+<li>Tabac : plus de fumeurs dans le groupe MTSS (Sharma 2011).</li>
+<li>Âge, circonférence de jambe : liens controversés.</li>
+<li>Winters 2013 : la plupart de ces facteurs ne se modifient pas, donc il est difficile d'en tirer un protocole.</li></ul>` },
+      { titre: "4. Physiopathologie : deux modèles, pas de consensus", html: `<ul><li><b>Modèle 1, réaction de stress osseux</b> : le remodelage du tibia devient inadapté sous le stress répétitif (Moen 2009, Naderi 2020).</li>
+<li><b>Modèle 2, traction</b> des fléchisseurs plantaires et de leurs fascias sur le tibia et le périoste (Edama 2017, Ohya 2017).</li>
+<li>Dissections contradictoires sur les structures en cause :<ul><li>Stickley 2009 (16 cadavres) : seul le <b>fascia crural profond</b> s'insère nettement sur le tiers distal du bord médial, là où siègent les symptômes.</li>
+<li>Brown 2016 (13 cadavres) : le soléaire s'insère plus que le long fléchisseur des orteils ; le tibial postérieur ne serait pas impliqué.</li>
+<li>Edama 2017 : le long fléchisseur des orteils (FDL) s'insère plus que le soléaire.</li>
+<li>Nakamura 2019 (échographie, 50 sujets) : FDL inséré chez 100 % des sujets ; le soléaire ne serait pas impliqué.</li></ul></li>
+<li>Activité musculaire :<ul><li>Naderi 2020 (prospectif, plus grand échantillon) : pronation <b>dynamique</b> accrue (DAI) mais pas de différence de posture statique (FPI), et EMG du soléaire plus élevé. La pronation dynamique prédirait mieux que la posture statique.</li>
+<li>Rathleff 2011 trouvait au contraire une activité du soléaire plus faible, sans doute à cause de la douleur.</li></ul></li>
+<li>Force et endurance :<ul><li>Éversion plus forte chez les MTSS (Yüksel 2011).</li>
+<li>Flexion plantaire de la 1re MTP plus forte, sans doute une adaptation (Saeki 2017).</li>
+<li><b>Endurance des fléchisseurs plantaires plus faible</b> (Madeley 2007), sans savoir si c'est une cause ou un effet.</li></ul></li>
+<li>Raideur en élastographie :<ul><li>Akiyama 2016 : gastrocnémiens, soléaire, tibial antérieur et long fibulaire plus raides, sans lien avec la flexion dorsale.</li>
+<li>Saeki 2018 : tibial postérieur et FDL plus raides, gastrocnémiens et soléaire non.</li>
+<li>30 min de course raidissent le tibial postérieur et le FDL (Ohya 2017).</li></ul></li>
+<li>Fascia : Bouché et Johnson 2007 (3 cadavres) montrent que l'excentrique des fléchisseurs plantaires en pronation tend le fascia sur la crête médiale.</li></ul>` },
+      { titre: "5. Diagnostic : anamnèse et palpation", html: `<ul><li>L'<b>imagerie</b> (radio, écho, IRM, scanner, scintigraphie) ne distingue pas les athlètes avec et sans MTSS. Elle n'est donc pas logique pour poser ou écarter le diagnostic.</li>
+<li>Winters 2018 : diagnostic par anamnèse et examen physique d'une fiabilité <b>presque parfaite</b> entre médecins et kinés, quelle que soit l'expérience. Les blessures associées sont aussi repérées de façon fiable. Le module annonce une approche standardisée en 7 étapes.</li>
+<li><b>Anamnèse</b> : la douleur doit être induite par l'exercice, pendant ou après. Sinon, le MTSS est peu probable. Questions :<ul><li>Focale ou diffuse ? Uni- ou bilatérale ?</li>
+<li>Type de douleur ? À quel moment du jour ou de la nuit ?</li>
+<li>Délai de soulagement à l'arrêt ?</li>
+<li>Début progressif ou après un choc ? Évolution ?</li>
+<li>Facteurs aggravants et soulageants ?</li>
+<li>Facteurs favorisants : terrain, chaussures, bitume, activité inhabituelle, sommeil, échauffement ?</li>
+<li>Antécédents, et traitements déjà tentés ?</li></ul></li>
+<li>Rechercher <b>crampes, brûlures, pression dans le mollet</b> (syndrome des loges) et des <b>picotements ou un pied froid</b>.</li>
+<li><b>Palpation</b> du bord postéro-médial : douleur reconnaissable sur <b>5 cm consécutifs ou plus</b> = MTSS confirmé. Moins de 5 cm, ou aucune douleur reconnaissable : penser à une autre lésion (fracture de stress).</li>
+<li>Palper aussi les structures voisines douloureuses : environ <b>1/3 (32 %)</b> des athlètes ont une blessure associée de la jambe (Lohrer 2019).</li>
+<li>Écarter une pathologie grave : gonflement important, érythème.</li></ul>` },
+      { titre: "6. Diagnostics différentiels", html: `<table class="tbl"><tr><th>Pathologie</th><th>Ce qui oriente (Fullphysio)</th></tr>
+<tr><td><b>Fracture de fatigue (SF)</b></td><td>Début insidieux, aggravation progressive, douleur localisée, après une hausse, un changement ou une reprise de charge. Douleur parfois nocturne. Palpation punctiforme, parfois tuméfaction. Face <b>antérieure</b> du tibia = « haut risque » (convexité, distraction). Face <b>postéro-médiale</b> = « bas risque » (concavité, compression).</td></tr>
+<tr><td><b>Syndrome des loges d'effort (CECS)</b></td><td>Pas de douleur au repos. Douleur sourde ou brûlure peu après le début de l'effort, qui augmente puis disparaît à l'arrêt (en général en 15 min). Apparaît toujours au même moment de l'effort. Aussi : oppression, faiblesse, crampes, perte sensitive. Test de référence : <b>pression intramusculaire</b>. Peu de guérison spontanée.</td></tr>
+<tr><td><b>Compression nerveuse (NE)</b></td><td>La nuit, au repos ou à l'effort prolongé. Paresthésies, gonflement local, faiblesse, réflexes modifiés, symptômes pendant des heures à des jours après l'effort. Nerfs : <b>fibulaire commun</b>, <b>fibulaire superficiel</b> (sortie du fascia, face latérale de jambe et dos du pied), <b>saphène</b> (au-dessus de la malléole interne). Confirmation : injection anesthésiante, bloc, EMG.</td></tr>
+<tr><td><b>Artère poplitée piégée (PAES)</b></td><td>Moins de 30 ans. Douleur dans les <b>gastrocnémiens</b>, claudication (escaliers, course), bilatérale dans plus d'1/3 des cas, disparition immédiate à l'arrêt. Forme anatomique (plus de 80 % d'hommes) ou fonctionnelle (hypertrophie des gastrocnémiens). Baisse du pouls aux manœuvres = pathognomonique. Écho-doppler dynamique, IRM ou ARM, artériographie = gold standard.</td></tr></table>
+<ul><li><b>Milgrom 2020</b> : <b>test de saut</b> en cas de douleur et sensibilité : sensibilité 100 %, spécificité 45 %, VPP 74 %, VPN 100 % pour la fracture de stress du tibia médial. Le <b>fulcrum test</b> n'est pas lié à la fracture.</li>
+<li>Les fractures ne survenaient que si la zone sensible mesurait <b>≤ 10 cm</b>, jamais au-delà. Le score de douleur à l'activité ne prédit pas la fracture.</li>
+<li>Une courte période de repos <b>sans imagerie</b> a résolu plus de 2/3 des fractures suspectées. La clinique du coureur met en garde contre la surmédicalisation : seules les fractures « à haut risque » doivent être investiguées.</li>
+<li>Athlète féminine : penser à la triade (troubles alimentaires, aménorrhée, ostéoporose).</li>
+<li><b>RLPP</b> (Running Leg Pain Profile, armée néerlandaise) : test sur tapis à vitesse et pente croissantes. Le patient note sa douleur chaque minute dans 4 à 6 zones, ce qui distingue MTSS, CECS ou les deux. Le CECS se reproduit mieux à la marche.</li></ul>` },
+      { titre: "7. Bilan et outils de mesure", html: `<ul><li><b>Score MTSS</b> (Winters 2015 : valide, fiable, sensible), en 4 domaines :<ul><li>Limitation sportive.</li>
+<li>Douleur au sport.</li>
+<li>Douleur dans la vie quotidienne (debout, marche, escaliers).</li>
+<li>Douleur au repos (nuit, toucher).</li></ul>
+Chez 133 patients : 78 % ont réduit leur sport, 97 % ont mal au sport, 69 % à la marche, 64 % au repos.</li>
+<li><b>Toutes les 2 semaines</b>, deux questions :<ul><li>Fréquence des symptômes : jamais, 1-2 fois, 1-2 fois par semaine, 3-6 fois par semaine, chaque jour, plusieurs fois par jour.</li>
+<li>Douleur de 0 à 10 : habituelle, pire, pire au sport, plus faible.</li></ul></li>
+<li><b>Test de course sur tapis</b>, avec les chaussures de l'athlète (non validé, utilisé par Moen 2010 et 2012) :<ul><li>2 min à 7,5 km/h, puis 10 km/h jusqu'à une EVA de 4/10.</li>
+<li>On garde les « mètres parcourus à 10 km/h », qui fixent le stade de reprise.</li>
+<li>Objectif final : 18 min de course continue dehors, sur béton, EVA &lt; 4/10.</li></ul></li>
+<li>À noter aussi : poids, taille, IMC, sport, <b>centimètres douloureux</b> à la palpation (Moen 2012).</li>
+<li>Batterie de tests non spécifiques :<ul><li>Navicular drop test (en premier).</li>
+<li>Weight bearing lunge.</li>
+<li>Amplitudes : flexion dorsale en charge, genou tendu, normale 38 ± 4° (Munteanu 2009) ; flexion plantaire en décharge, genou fléchi, 30 à 50° ; hanche assise à 90° de flexion, RI 30-45° et RE 50-60° (Dufour et Pillu 2011). Comparer les deux côtés.</li>
+<li>Star excursion balance test modifié.</li>
+<li>Heel rise test.</li>
+<li><b>Single leg drop jump</b> : plinth de 30,5 cm, puis fatigue jusqu'à Borg 7, puis 3 sauts. Filmé à 240 images/s.</li>
+<li>Force isométrique des abducteurs de hanche au dynamomètre (3 s, 2 essais, en Newton ; Boling 2009).</li>
+<li><b>Algomètre à pression</b>, fiable dans le MTSS (Aweid 2014).</li></ul></li></ul>` },
+      { titre: "8. Repos relatif, entraînement croisé, éducation", html: `<ul><li>Arrêter d'abord <b>la vitesse, les intervalles et les sauts</b>.</li>
+<li>Durée du repos : selon les critères IRM de Fredericson. Sans IRM, jusqu'à ne plus avoir mal dans la vie quotidienne ni à la palpation (Johnson et Stephen 2020).</li>
+<li>Mais selon une méta-analyse (Smith 2017), garder un peu de douleur en charge semble plus bénéfique que décharger jusqu'à l'indolence. En clinique : <b>≤ 2/10</b> pendant l'activité.</li>
+<li>Souvent <b>4 à 6 semaines</b> (Galbraith et Lavallee 2009).</li>
+<li><b>Entraînement croisé</b> : vélo, natation, course en piscine. L'aérobie apporte des endorphines, augmente le métabolisme de 5-10 % jusqu'à 48 h et réduit l'inflammation systémique.</li>
+<li>À court terme : réduire les stresseurs, éviter la glace et les anti-inflammatoires, et mettre un tape de soutien temporaire.</li>
+<li>Principe : <b>gestion de la charge</b>. Aucune modalité isolée n'a montré une grande efficacité (Winters 2013, 2019) : marche, repos, glace, ondes de choc, étirements, renforcement, course graduée, attelles, injections. On s'appuie donc sur le raisonnement clinique.</li>
+<li>Étirer le mollet seulement s'il existe une <b>asymétrie de raideur</b> (Dubois 2019).</li>
+<li>Éducation : métaphore du <b>récipient et du robinet</b> (« trop, trop vite »). La plupart des blessures suivent un changement, parfois non perçu (fatigue, stress, nutrition).</li></ul>` },
+      { titre: "9. Quantifier le stress mécanique, technique et chaussures", html: `<ul><li>« Une bonne QSM représente <b>80 %</b> du traitement des blessures du coureur » (Dubois 2019). La mise en charge favorise le remodelage osseux (Vlachopoulos 2018).</li>
+<li>Après le repos relatif : mise en charge graduelle du tibia plus exercices de flexion plantaire, puis autonomie avec suivi par le score MTSS.</li>
+<li>Ordre (Dubois 2019) : <b>volume quotidien → intervalles → vitesse → dénivelé positif</b>.</li>
+<li><b>+10 % de volume par semaine</b> maximum (Winters 2019, Dubois 2019), une règle jamais validée de façon absolue. Jusqu'à +20-30 % pourrait être sûr sous 20 km par semaine ou en reprise sous 40 % du volume habituel (Damsted 2018). Des applications de course aident à éviter les pics.</li>
+<li><b>Courir « léger »</b> : moins de bruit, cadence &gt; 170 pas/min, attaque médio- ou avant-pied, chaussures plus minimalistes. C'est le <b>taux</b> d'application de la force d'impact qui compte, plus que son intensité.</li>
+<li>Premier changement conseillé : des chaussures plus simples et légères. Ensuite <b>+5 pas/min</b> à vitesse égale si la cadence est d'environ 160. Cible : environ 180 pas/min.</li>
+<li>Toujours progressif : moins d'impact = plus de charge sur la chaîne postérieure et le pied.</li>
+<li>Chaussures : indice minimaliste ≥ 70 %, avant-pied large. Compter environ <b>1 mois de transition par tranche de 10-20 %</b> d'indice. Si blessé au pied, à l'Achille ou au mollet depuis moins de 6 semaines : garder des chaussures &lt; 50 % d'indice.</li></ul>` },
+      { titre: "10. Renforcement et entraînement neuromusculaire", html: `<ul><li>Aucune preuve ni recommandation claire sur le renforcement dans le MTSS : seulement des hypothèses.</li>
+<li><b>Pied</b> : short foot et toe spread (Pabon-Carrasco 2020). Avec le grand fessier, ils réduisent la chute naviculaire chez les pieds plats (Goo 2016). Le short foot fait mieux que les semelles sur le NDT et le Y-balance (Kim et Kim 2016).</li>
+<li>Si le navicular drop est positif (Johnson et Stephen 2020) : renforcement du pied, réentraînement à la marche, chaussures, orthèses ou taping.</li>
+<li>Mais Dubois 2019 ne considère pas le pied pronateur comme un facteur de risque, et les systèmes anti-pronation des chaussures ne protègent pas.</li>
+<li><b>Tibial antérieur en excentrique</b> pour contrôler la fin de flexion plantaire (Hamstra-Wright 2015). <b>Tibial postérieur</b>, plus étirement de l'ilio-psoas, plus towel curl en cas d'effondrement dynamique de l'arche (Alam 2019).</li>
+<li><b>Endurance des fléchisseurs plantaires</b> : piste en prévention et en traitement (Madeley 2007). Raideur du FDL et du tibial postérieur : étirements éventuels.</li>
+<li><b>Hanche</b> : liens contradictoires, mais rôle préventif probable ; la force de hanche est corrélée au YBT. Protocole <b>Pau-Toronto</b> (Bouvard 2004) : dissociation tronc-membres, équilibre unipodal, correction de l'hyperlordose, abdominaux, stabilisateurs du bassin.</li>
+<li>Particularités anatomiques (hors malformation sévère) : ne prédisposent pas (Dubois).</li>
+<li><b>Neuromusculaire</b> (seul ECR, Mendez-Rebolledo 2021, jeunes athlètes féminines) : +30 min après la séance pendant 6 semaines. Sauts, réceptions, course, force, endurance, agilité, équilibre, gainage, pliométrie au poids du corps. Le risque de MTSS diminue. À faire en pré-saison, puis toute la saison.</li>
+<li>Proprioception chez le sprinteur avec BOSU et swiss ball (Franco-Romero 2012).</li></ul>` },
+      { titre: "11. Glace, AINS, taping, bas, ondes de choc, injections, chirurgie", html: `<ul><li><b>Glace dans le MTSS</b> : elle diminuerait douleur et sensibilité (Ahmed 2020, Nayak 2020). Massage à la glace possiblement efficace, niveau de preuve 3-4 (Winters 2013). Mais Dubois 2019 déconseille glace, gels antalgiques et anti-inflammatoires.</li>
+<li><b>AINS</b> : trop prescrits. Ils inhibent l'inflammation nécessaire à la guérison et fragiliseraient les tissus (Duchesne 2017, Côté 2008).</li>
+<li><b>Taping</b> :<ul><li>Kinésiotape : efficacité non établie (Guo 2022 : 4 études, 141 participants). Preuve de très faible certitude pour un KT anti-pronation à 1 semaine (Egerton 2022).</li>
+<li>Le KT réduirait la chute naviculaire et la charge médiale à court terme (Prusak 2014, Griebert 2016).</li>
+<li>KT meilleur qu'une orthèse sur la douleur et le saut (Kachanathu 2018). Pas de différence KT/tape rigide sur la douleur (Sharma 2017).</li>
+<li>Tape rigide « navicular sling » : contrôle la hauteur naviculaire en jogging (Kim et Park 2017).</li>
+<li>Poses détaillées : KT en Y de Griebert (queue au tiers proximal du tibia médial, branches autour de la malléole médiale, 75 %), RT et KT de Kim et Park.</li></ul></li>
+<li><b>Bas de compression</b> : un seul ECR (Moen 2012). Aucune différence sur le délai pour finir le programme de course ni sur la satisfaction.</li>
+<li><b>Ondes de choc</b> : preuves contradictoires.<ul><li>Pour : 1 séance (1 500 impulsions, 0,20 mJ/mm²) avec des exercices donne 82,6 % de réussite en 4 semaines chez des militaires (Gomez Garcia 2017). Aussi Moen 2012, Rompe 2010 (radiales), Schroeder 2021 (utilisable en saison).</li>
+<li>Contre : la dose standard ne fait pas mieux que le placebo (Newman 2017).</li></ul></li>
+<li><b>Prolothérapie</b> (dextrose 15 %, échoguidée) : baisse de la douleur à moyen terme (Padhiar 2021). Étude pilote positive (Curtin 2011).</li>
+<li><b>Chirurgie</b> (fasciotomie postéro-médiale ± stripping du périoste) : seulement des séries de cas. 69-92 % de bons résultats sur la douleur, retour au sport chez 31-93 %. À éviter en première intention.</li></ul>` }
+    ],
+    objectifs: [
+      { cat: "edu", obj: "MTSS : comprendre, poser des attentes réalistes", phase: "Dès la 1re séance",
+        plan: ["Expliquer la nature du MTSS et son lien avec la charge (récipient et robinet)", "Délais : 70-72 jours en moyenne, 16-18 semaines, jusqu'à 9-12 mois si plus de 3 mois de douleur", "Chercher le changement récent (chaussures, terrain, volume, technique, vitesse, dénivelé, fatigue, stress, nutrition)", "Récidive 20-32 % : prévention à long terme"],
+        tests: ["Score MTSS (Winters 2015)", "2 questions toutes les 2 semaines (fréquence + douleur 0-10)"],
+        exos: {} },
+      { cat: "douleur", obj: "MTSS : soulager et réduire le stress sur le tibia", phase: "Phase initiale (repos relatif, souvent 4 à 6 semaines)",
+        plan: ["Stop vitesse, intervalles, sauts, côtes", "Douleur ≤ 2/10 à l'activité, pas l'arrêt total", "Tape de soutien à court terme seulement", "Glace et AINS : avis divergents dans le module (voir remarques)"],
+        tests: ["Palpation : centimètres douloureux du bord postéro-médial", "Algomètre à pression", "EVA à l'activité"],
+        exos: { 1: ["Vélo", "Natation", "Course en piscine"] } },
+      { cat: "force", obj: "MTSS : renforcer pied, jambe et hanche", phase: "Après le repos relatif, en parallèle de la mise en charge",
+        plan: ["Flexion plantaire (endurance) avec la mise en charge graduelle", "Pied : short foot, toe spread, towel curl si arche qui s'effondre", "Tibial postérieur ; tibial antérieur en excentrique", "Hanche et tronc (Pau-Toronto)", "Étirer le mollet seulement si asymétrie de raideur"],
+        tests: ["Heel rise test", "Navicular drop test", "Force isométrique des abducteurs de hanche (dynamomètre)", "Weight bearing lunge, amplitudes de cheville et de hanche"],
+        exos: { 1: ["Short foot (ESF)", "Toe spread", "Towel curl", "Flexion plantaire bipodale"], 2: ["Flexion plantaire unipodale en endurance", "Tibial postérieur contre résistance", "Tibial antérieur en excentrique", "Pau-Toronto : dissociation tronc-membres, gainage, stabilisateurs du bassin"], 3: ["Équilibre unipodal sur BOSU ou swiss ball", "Renforcement du grand fessier combiné au travail du pied"] } },
+      { cat: "neuro", obj: "MTSS : contrôle neuromusculaire et proprioception", phase: "Fin de rééducation, puis pré-saison et toute la saison",
+        plan: ["Programme neuromusculaire de 30 min ajouté après l'entraînement (Mendez-Rebolledo 2021)", "Inclure cheville, pied et tronc"],
+        tests: ["Star excursion balance test modifié", "Single leg drop jump (vidéo 240 i/s)"],
+        exos: { 2: ["Équilibre unipodal", "Gainage (core stability)"], 3: ["Sauts et réceptions", "Agilité", "Pliométrie au poids du corps", "Proprioception sur BOSU ou swiss ball"] } },
+      { cat: "course", obj: "MTSS : reprendre la course sans récidive", phase: "Quand la vie quotidienne est indolore",
+        plan: ["Point de départ selon les mètres parcourus à 10 km/h", "Volume → intervalles → vitesse → dénivelé positif", "+10 % par semaine (jusqu'à 20-30 % si moins de 20 km par semaine ou reprise sous 40 %)", "Courir léger : +5 pas/min, cible environ 180 ; chaussures plus minimalistes, transition d'environ 1 mois par 10-20 % d'indice"],
+        tests: ["Test de course sur tapis (7,5 puis 10 km/h jusqu'à EVA 4/10)", "RLPP si doute avec un syndrome des loges"],
+        exos: { 2: ["Course continue sur terrain plat, volume progressif", "Course avec métronome (+5 pas/min)"], 3: ["Intervalles", "Vitesse", "Côtes (dénivelé positif)"] } },
+      { cat: "rts", obj: "MTSS : critère de retour à la course", phase: "Fin de prise en charge",
+        plan: ["Critère du module : 18 min de course continue dehors, sur béton, EVA < 4/10 (Moen 2012)"],
+        tests: ["Test de course sur tapis", "Score MTSS"],
+        exos: { 3: ["18 min de course continue en extérieur sur béton"] } },
+      { cat: "prev", obj: "MTSS : prévenir la récidive", phase: "Toute la saison",
+        plan: ["Programme neuromusculaire en pré-saison et en saison", "Éviter les pics de charge (application de course)", "Changements de chaussures ou de technique toujours progressifs", "Femme : penser à la triade (alimentation, règles, os)"],
+        tests: ["Score MTSS", "Navicular drop test"],
+        exos: {} }
+    ],
+    remarques: [
+      { t: "Première ou deuxième blessure du coureur ?", d: "Ta fiche de cours : 2e blessure du coureur (9,4 %, derrière la tendinopathie d'Achille, Kakouris 2021). Fullphysio : la plus fréquente chez le coureur récréatif (16 %, Mulvad 2018), et dans le top 5 de Kakouris 2021 sans en donner le rang. Les deux chiffres viennent d'études différentes." },
+      { t: "Peu d'expérience en course : facteur prouvé ?", d: "Ta fiche de cours le classe parmi les facteurs prouvés. Fullphysio cite la méta-analyse de Reinking 2017 : ni les années de pratique ni le kilométrage ne sont significatifs (Hubbard 2009 et Lee 2009 concluent le contraire). C'est donc discuté." },
+      { t: "Traction musculaire : hypothèse abandonnée ?", d: "Ta fiche : hypothèse de la traction « plus ancienne, moins soutenue ». Fullphysio : c'est l'un des deux modèles dominants, sans consensus, avec des dissections contradictoires (le fascia crural profond pour Stickley 2009, le FDL pour Edama 2017 et Nakamura 2019)." },
+      { t: "Fracture de fatigue : 5 cm ou 10 cm ?", d: "Les deux sources disent : moins de 5 cm de douleur à la palpation = penser à une fracture. Fullphysio ajoute Milgrom 2020 : les fractures se voyaient jusqu'à ≤ 10 cm de zone sensible. Une zone de 5 à 10 cm n'exclut donc pas une fracture. Le test de saut a une VPN de 100 % mais une spécificité de 45 % : un saut indolore rassure, un saut douloureux ne prouve pas la fracture." },
+      { t: "Délai de 15-18 semaines : quelle source ?", d: "Ta fiche attribue « 15 à 18 semaines avant une course intense indolore » à Moen 2012. Fullphysio attribue à Moen 2012 une moyenne de 6 mois pour 18 min de course, et donne 16 à 18 semaines d'après la revue de Menéndez 2020. Les 70 jours de Mulvad 2018 (environ 10 semaines) concordent." },
+      { t: "Glace dans le MTSS : Fullphysio se contredit", d: "Pour cette pathologie seulement : le chapitre cryothérapie cite des études où la glace soulage (Ahmed 2020, Nayak 2020, massage à la glace niveau 3-4 selon Winters 2013). Le même module conseille pourtant d'éviter la glace à court terme (Dubois 2019). À trancher avec ton enseignant." },
+      { t: "Pronation : facteur de risque ou non ?", d: "Fullphysio retient la chute du naviculaire et la pronation dynamique (Naderi 2020) comme facteurs, et propose de traiter un navicular drop positif. Le même module cite Dubois 2019 : le pied pronateur n'est pas un facteur de risque. Ta fiche classe aussi la chute naviculaire en « prouvé » et l'hyperpronation en « discutée »." },
+      { t: "Programme de course annoncé mais absent du texte", d: "Le chapitre bilan renvoie à un « programme de réentraînement à la marche et course à pied » en partie 3 pour choisir le stade de reprise. Ce programme n'apparaît dans aucun chapitre en texte (le chapitre « Exemples d'exercices » ne contient qu'une vidéo). Les stades ne sont donc pas repris ici." },
+      { t: "Démarche « en 7 étapes » incomplète", d: "Le module annonce l'approche de Winters 2018 en 7 étapes, mais ne nomme que la 1re (douleur d'effort), la 3e (crampes, brûlures, pied froid) puis la palpation." },
+      { t: "PAES : manœuvres probablement inversées", d: "Fullphysio écrit « flexion plantaire passive ou flexion dorsale active » genou tendu. Les manœuvres de provocation habituellement décrites sont la flexion plantaire <b>active</b> (contre résistance) et la flexion dorsale <b>passive</b>. À vérifier avant de l'apprendre." }
+    ]
+  };
+  // ---------------------------------------------------------------------------------
+  // SBIT (bandelette ilio-tibiale) : module Fullphysio lu en entier le 08/12/2026
+  // ---------------------------------------------------------------------------------
+  FP.fiches.sp_itb = {
+    modules: [{ t: "Module « Syndrome de la bandelette iliotibiale »", url: FPM + "86e4f564-0fbe-4d99-a49a-8e3c40b12ec5", maj: "23/08/2024 ; lu en entier le 08/12/2026 (8 chapitres, tirés de la masterclass d'Anh Phong Nguyen ; diapositives lues)" }],
+    intro: "Le module Fullphysio s'appuie surtout sur la scoping review de <b>Nguyen 2023</b> (98 études, 8 ECR seulement). Il apporte : l'anatomie de la zone, avec un <b>tissu graisseux</b> sensible et <b>pas de bourse</b>. Il distingue la friction, qui n'existe que chez certains, de la compression, présente chez tous. Selon lui, la technique de course ne prédit pas le SBIT. Il recense ce que les ECR montrent ou non, propose une prise en charge en <b>deux phases</b> (Fredericson et Bekker 2016) et pose une règle de reprise stricte : <b>jamais de douleur</b>.",
+    blocs: [
+      { titre: "1. Épidémiologie", html: `<ul><li>Pathologie de surcharge, surtout chez le coureur et le cycliste : environ <b>12 % des coureurs</b> et jusqu'à <b>20 % des cyclistes</b>.</li>
+<li>L'une des principales causes de douleur latérale du genou. Avec la douleur fémoro-patellaire, c'est la pathologie du genou la plus fréquente chez le coureur.</li>
+<li>Introduction du module (Kakouris 2021) : juste derrière la douleur fémoro-patellaire et la périostite, à égalité avec la fasciite plantaire.</li>
+<li>Beaucoup de publications depuis 20 ans, mais elles reprennent souvent des données existantes. Travaux de référence : Messier 1995, Orchard 1996, Taunton 2002, Noehren 2007, Fredericson et Bekker 2016.</li></ul>` },
+      { titre: "2. Anatomie et mécanisme : compression pour tous, friction pour certains", html: `<ul><li>La bandelette elle-même est <b>rarement touchée</b> : ce sont surtout les structures autour qui souffrent.</li>
+<li>Elle est multiarticulaire, reliée au <b>grand fessier</b> et à la hanche. Elle aide à garder le genou en extension à l'appui, ce qui rend la course économique (« born to run »).</li>
+<li><b>Pas de bourse</b> anatomique à cet endroit : un épanchement en imagerie peut être pris à tort pour une bourse.</li>
+<li>Entre la bandelette et le condyle fémoral latéral se trouve un <b>tissu graisseux</b> proche du corps de Hoffa. Il est riche en vaisseaux, nerfs et mécanorécepteurs (corpuscules de Pacini). C'est la source probable de la douleur.</li>
+<li><b>Friction</b> (« essuie-glace », Orava 1978) : les fibres postérieures frottent sur l'arrière de l'épicondyle latéral. Ce n'est possible que si la bandelette est assez large, car certains sujets symptomatiques ne l'ont pas.</li>
+<li><b>Compression</b>, présente chez tous : en flexion sous charge (chaîne fermée), la bandelette écrase le tissu graisseux contre l'épicondyle, surtout vers <b>30°</b>.</li>
+<li>En course, chaque appui fléchit le genou d'environ 30°. La compression est normale. Elle devient un problème quand les tissus graisseux sont sensibilisés.</li>
+<li>Cercle vicieux : l'inflammation amène du liquide, la pression augmente, et chaque compression fait plus mal. Courir avec la douleur entretient l'œdème et retarde la guérison.</li></ul>` },
+      { titre: "3. Facteurs de risque : la charge, pas la technique", html: `<ul><li>L'<b>overstride</b> augmente le freinage et la flexion du genou (Nguyen 2023). Pourtant, <b>la façon de courir ne prédit pas le SBIT</b>. Aucun facteur cinématique n'est clairement établi (Willwacher, Balachandar) : avec ou sans overstride, le risque est le même.</li>
+<li>Cause principale : la <b>contrainte de travail</b>. Environ <b>80 %</b> des blessures viennent d'erreurs d'entraînement : volume, intensité, fréquence ou durée. Les <b>baisses</b> de charge comptent aussi, pas seulement les hausses.</li>
+<li>Noble 1979 : 84 % des patients avaient des erreurs d'entraînement.</li>
+<li>Contexte à risque :<ul><li>Coureur peu expérimenté, pas préparé au volume.</li>
+<li>Gros volume hebdomadaire, sorties longues.</li>
+<li><b>Dénivelés négatifs</b> (montagne).</li></ul></li></ul>` },
+      { titre: "4. Examen subjectif", html: `<ul><li>Le SBIT se confirme par :<ul><li>L'anamnèse : volume, traitements antérieurs, comportement de la douleur.</li>
+<li>Une palpation spécifique sur le condyle fémoral latéral.</li>
+<li>Un <b>test de Noble</b> positif qui reproduit la douleur.</li></ul></li>
+<li>Douleur latérale du genou : le plus probable est un <b>SBIT</b> ou une atteinte du <b>ménisque latéral</b> (tableau de Brukner et Khan).</li>
+<li>Douleur chronique (sans traumatisme) ou aiguë (événement précis).</li>
+<li><b>Signes du SBIT</b> :<ul><li>Hausse soudaine du volume ou de la durée, descentes, courses en dévers (jambe côté descente).</li>
+<li>La douleur est plus aggravée par le <b>jogging lent</b> que par les allures rapides.</li>
+<li>Douleur à l'activité, parfois claquements et gonflement, au-dessus de l'interligne latéral.</li>
+<li>Apparaît à une distance ou une durée précise, parfois au même endroit du parcours.</li>
+<li>Douleur en s'accroupissant ou en descendant les escaliers.</li>
+<li>Typiquement après <b>2 km de course ou 10 km de marche</b> (Renne).</li>
+<li>Plainte la plus fréquente : douleur latérale aiguë et focale après un temps de course (Noble 1979).</li></ul></li>
+<li><b>Tendinopathie du biceps fémoral</b> : la douleur diminue après l'échauffement, revient après l'arrêt ou le lendemain. Elle est liée au sprint et aux frappes de balle.</li>
+<li>Si traumatisme, penser à :<ul><li>Contusion osseuse.</li>
+<li>Subluxation de la tête de la fibula.</li>
+<li>Instabilité rotulienne.</li>
+<li>Déchirure du ménisque latéral (torsion, blocages).</li>
+<li>Point d'angle postéro-latéral.</li>
+<li>Anse de seau, corps étranger.</li></ul></li>
+<li>Après 50 ans : arthrose latérale, ménisque dégénératif.</li>
+<li>Douleurs <b>référées</b> : lombaire (radiculaire), nerf fibulaire commun (faiblesse, paresthésies).</li>
+<li>Douleur proximale de la fibula avec une entorse de cheville : instabilité tibio-fibulaire proximale ou fracture de Maisonneuve.</li></ul>` },
+      { titre: "5. Examen physique", html: `<ul><li><b>Observation</b> debout, à la marche, en décubitus dorsal et latéral.</li>
+<li><b>Mouvements</b> :<ul><li>Actifs : flexion, extension, rotation tibiale.</li>
+<li>Passifs : mobilité et extensibilité.</li>
+<li>Résistés : flexion et rotation tibiale.</li>
+<li>Fonctionnels : squat, sauts unipodaux.</li></ul></li>
+<li><b>Palpation</b> : douleur <b>2-3 cm au-dessus de l'interligne latéral</b>, sur l'épicondyle fémoral latéral, parfois avec crépitation ou gonflement. Palper aussi le rétinaculum latéral, l'interligne, la bandelette, le biceps fémoral et le moyen fessier.</li>
+<li><b>Noble</b> : le test le plus pertinent. <b>Ober : pas fiable</b> pour ce diagnostic.</li>
+<li>Imagerie inutile sauf doute sur un diagnostic différentiel.</li>
+<li><b>Marche et course</b> : valgus dynamique, Trendelenburg (faiblesse des abducteurs). Cycliste ou rameur : vidéo au ralenti (adduction excessive du fémur, posture).</li>
+<li>Différentiels : douleur fémoro-patellaire ou instabilité rotulienne, entorse du ligament collatéral latéral, arthrose fémoro-tibiale latérale, lésion du ménisque latéral.</li></ul>` },
+      { titre: "6. Ce que disent (et ne disent pas) les preuves", html: `<p>Scoping review de Nguyen 2023 sur le traitement conservateur, sans la chirurgie : <b>98 études, 8 ECR</b>. Aucun ne permet de recommander une approche précise.</p>
+<table class="tbl"><tr><th>ECR</th><th>Résultat</th></tr>
+<tr><td>Massage transverse profond</td><td>Pas concluant</td></tr>
+<tr><td>Ultrason + crème anti-inflammatoire</td><td>Plus prometteur</td></tr>
+<tr><td>Infiltration de corticoïdes</td><td>Mieux que le placebo</td></tr>
+<tr><td>Ondes de choc</td><td>Pas mieux que le massage ; comparables au dry needling</td></tr>
+<tr><td>Renforcement progressif de hanche</td><td>Effets similaires aux étirements</td></tr>
+<tr><td>Mulligan</td><td>Mieux que le Mulligan placebo</td></tr></table>
+<ul><li>Aucun ECR n'a de groupe <b>« wait-and-see »</b>. La guérison spontanée pourrait faire aussi bien.</li>
+<li><b>Étirements</b> : 40 études en parlent, 10 études cliniques, aucun ECR étirement contre rien. <b>Aucune preuve</b> d'effet. Étirer la bandelette pourrait même augmenter la compression (hypothèse non confirmée). Ils persistent surtout par tradition.</li>
+<li>Adjuvants (glace, chaleur, orthèses, attelles, médicaments) : surtout des habitudes, pas des preuves.</li>
+<li>Noble (étude transversale, environ 100 cas) : <b>80 à 90 %</b> sans douleur et de retour au sport après une seule infiltration.</li></ul>` },
+      { titre: "7. Prise en charge en deux phases (Fredericson et Bekker 2016)", html: `<p><b>Phase 1 : douleurs quotidiennes</b>, ou sport impossible plus de 5 minutes.</p><ul><li>Modifier les activités douloureuses, repos relatif, éducation.</li>
+<li>Renforcer les abducteurs et les fessiers. L'effet sur la douleur et la fonction n'est pas démontré, mais il n'y a aucune contre-indication.</li>
+<li>Anti-inflammatoires oraux ou locaux.</li>
+<li><b>Infiltrations de corticoïdes</b> : seule modalité supérieure à l'attente passive pour réduire vite la douleur.</li>
+<li>Techniques myofasciales, foam roller, thérapie manuelle, Mulligan, ondes de choc, étirements : aucune n'a montré de supériorité sur l'attente.</li></ul>
+<p><b>Phase 2 : reprise progressive</b>, quand la douleur quotidienne et sportive est contrôlée.</p><ul><li>Règle stricte : <b>absence de douleur</b>.</li>
+<li>Le renforcement n'accélère pas la guérison mais reste recommandé, faute d'effet délétère.</li>
+<li><b>Thebuwanaarachchi 2024</b> : un programme d'exercices avec <b>bandes élastiques</b> (TBEP) gagne plus de force des abducteurs que l'électrostimulation. Il aiderait à prévenir les récidives.</li></ul>
+<p><b>Diapositive « Une prise en charge en deux temps »</b> (Baker et Fredericson 2016) :</p><ul><li><b>Phase 1</b>, vie quotidienne douloureuse ou sport impossible plus de 5 min :<ul><li>Modulation : modifier les activités douloureuses, repos relatif, éducation.</li>
+<li>Renforcement des abducteurs de hanche et des fessiers.</li>
+<li>Seulement si une reprise plus rapide est nécessaire : AINS, infiltrations de corticoïdes.</li>
+<li>Possible en complément : thérapie manuelle, ondes de choc, libération myofasciale, étirements.</li></ul></li>
+<li><b>Phase 2</b>, vie quotidienne non douloureuse :<ul><li>Retour progressif au sport : gestion de la charge (QSM) et de la douleur.</li>
+<li>Renforcement : abducteurs de hanche et fessiers, <b>quadriceps</b>, <b>core</b>, <b>fléchisseurs plantaires et pied</b>.</li></ul></li></ul>
+<p><b>Progression TBEP</b> (Thebuwanaarachchi 2024, diapositive), 3 fois par semaine, semaines 1-2 :</p>
+<table class="tbl"><tr><th>Étape</th><th>Exercice</th><th>Clé de coaching</th><th>Dosage</th></tr>
+<tr><td>1</td><td><b>Pont fessier avec bande élastique</b> : sur le dos, genoux fléchis, pieds à plat largeur de hanches ; serrer abdominaux et fessiers, monter le bassin.</td><td>Tronc gainé pendant tout le mouvement</td><td>15 × 3, bande moyenne</td></tr>
+<tr><td>2</td><td><b>Marche latérale avec bande</b> autour des chevilles, pieds joints : un pas à droite, puis le gauche suit, puis l'autre côté.</td><td>Position de mini-squat, genou dans l'axe hanche-cheville, orteils vers l'avant</td><td>15 × 3 par direction</td></tr>
+<tr><td>3</td><td><b>Marche en X avec bande</b> : pieds largeur d'épaules, bande croisée en X ; même pas latéral.</td><td>Comme l'étape 2</td><td>15 × 3 par direction</td></tr>
+<tr><td>4</td><td><b>Lutte contre le valgus</b> : bande autour de la jambe d'appui, qui tire le genou vers l'intérieur ; fléchir le genou d'appui jusqu'à environ 45°, puis revenir debout.</td><td>Le genou ne dépasse pas la ligne du 2e orteil</td><td>12 × 3 par jambe</td></tr></table>` },
+      { titre: "8. Retour à la course", html: `<ul><li>Reprendre la course ou le vélo <b>sans jamais provoquer de douleur</b>. Toucher la douleur ramène de l'œdème, donc de l'inflammation et des douleurs au quotidien.</li>
+<li>Plus de sorties par semaine, <b>courtes et fréquentes</b>.</li>
+<li>Allures <b>fractionnées</b> : accélérations, ralentissements, marche et course. Varier les terrains (pentes, virages).</li>
+<li>Comme on ne court que sans douleur, <b>aucun antalgique</b> ni technique de soulagement n'est recommandé dans cette phase.</li></ul>
+<p><b>Diapositive du module</b> (Clinique du coureur) :</p><ul><li>Non-douleur <b>absolue</b>.</li>
+<li>Au moins <b>3 sorties</b> par semaine.</li>
+<li>Reprise en fractionné. Allure continue à <b>60-70 % de VMA</b>, intervalles possibles au-delà de <b>85 % de VMA</b>.</li>
+<li><b>Éviter les descentes</b>. Varier le terrain : sentiers, virages.</li>
+<li>Contrôle de la foulée : <b>cadence</b>, réduction de l'overstriding.</li>
+<li>Modulation symptomatique : possible, mais avec un effet limité.</li></ul>` }
+    ],
+    objectifs: [
+      { cat: "edu", obj: "SBIT : comprendre la compression et gérer la charge", phase: "Dès la 1re séance",
+        plan: ["Expliquer le tissu graisseux comprimé vers 30° de flexion (pas de bourse)", "Chercher l'erreur d'entraînement : hausse ou baisse du volume, intensité, fréquence, durée, descentes", "Courir avec la douleur entretient l'œdème", "La technique de course ne prédit pas le SBIT"],
+        tests: ["Anamnèse : distance ou durée de déclenchement, lieu du parcours", "EVA, type de douleur"],
+        exos: {} },
+      { cat: "douleur", obj: "SBIT : calmer les douleurs quotidiennes (phase 1)", phase: "Douleur au quotidien ou sport impossible plus de 5 min",
+        plan: ["Repos relatif, modifier les activités douloureuses", "Avis médical si besoin : AINS, infiltration (seule supérieure à l'attente)", "Myofascial, foam roller, Mulligan, ondes de choc : pas de supériorité prouvée"],
+        tests: ["Palpation 2-3 cm au-dessus de l'interligne latéral", "Test de Noble", "Squat, descente d'escaliers"],
+        exos: { 1: ["Activités non douloureuses selon la tolérance"] } },
+      { cat: "force", obj: "SBIT : renforcer abducteurs et fessiers", phase: "Phase 1 et phase 2",
+        plan: ["Phase 1 : abducteurs de hanche et fessiers (pas d'effet prouvé sur la douleur, mais sans risque)", "Phase 2 : ajouter quadriceps, core, fléchisseurs plantaires et pied", "Progression TBEP avec bande élastique, 3 fois par semaine (Thebuwanaarachchi 2024)"],
+        tests: ["Trendelenburg", "Valgus dynamique à la marche et à la course", "Squat, sauts unipodaux"],
+        exos: { 1: ["Pont fessier avec bande élastique (15 × 3)", "Marche latérale, bande aux chevilles, en mini-squat (15 × 3 par direction)"], 2: ["Marche en X avec bande croisée (15 × 3 par direction)", "Lutte contre le valgus : flexion du genou d'appui à environ 45°, bande qui tire en dedans (12 × 3 par jambe)"], 3: ["Renforcement phase 2 : quadriceps, core, fléchisseurs plantaires et pied (exercices non détaillés dans le module)"] } },
+      { cat: "course", obj: "SBIT : reprendre la course sans douleur", phase: "Phase 2 : douleur quotidienne et sportive contrôlée",
+        plan: ["Règle d'or : jamais de douleur (non-douleur absolue)", "Sorties courtes et fréquentes, au moins 3 par semaine", "Fractionner : accélérations, ralentissements, marche et course ; continu à 60-70 % de VMA, intervalles au-delà de 85 % de VMA", "Éviter les descentes ; varier le terrain (sentiers, virages)", "Contrôle de la foulée : cadence, moins d'overstriding", "Pas d'antalgique pour pouvoir courir"],
+        tests: ["Douleur pendant et après la sortie : doit rester à 0"],
+        exos: { 2: ["Alternance marche-course", "Sorties courtes et fréquentes, allure continue à 60-70 % de VMA"], 3: ["Intervalles au-delà de 85 % de VMA", "Sentiers et virages (sans descentes)"] } }
+    ],
+    remarques: [
+      { t: "Une bourse sous la bandelette ?", d: "Ton cours 1 parle de comprimer la bourse, et d'une bursite qui se traite par médicaments. Fullphysio : il n'existe <b>pas de bourse anatomique</b> à cet endroit ; c'est un tissu graisseux richement innervé. Le CR du 15/10 parle lui aussi de compression des tissus sensibles." },
+      { t: "Friction : dépassée ou pas ?", d: "Ta fiche : l'ancien modèle « frottement » est dépassé. Fullphysio est plus nuancé : la <b>compression</b> existe chez tous, la <b>friction</b> seulement si la bandelette est assez large. Le chapitre définition parle même encore d'« inflammation réactionnelle » au frottement." },
+      { t: "Foulée étroite, abducteurs : facteurs de risque ?", d: "Ta fiche cite la foulée étroite (adduction de hanche) et la faiblesse des abducteurs. Fullphysio : aucun facteur biomécanique de course ne prédit le SBIT (études prospectives) ; la cause principale est la charge (environ 80 % d'erreurs d'entraînement)." },
+      { t: "Glace dans le SBIT", d: "Pour cette pathologie : ta fiche propose de la glace 10-15 min. Fullphysio range la glace parmi les adjuvants sans preuve, et ne recommande aucun antalgique pendant la reprise puisqu'on court sans douleur." },
+      { t: "Pentes à la reprise : le texte et la diapositive divergent", d: "Le texte du chapitre retour à la course conseille de varier les terrains « (pentes, virages) ». La diapositive du même chapitre dit « éviter les descentes » et varier avec sentiers et virages. Ta fiche dit aussi : le plat d'abord, les descentes en dernier. Retiens donc : pas de descentes au début." },
+      { t: "Technique de course : inutile ou à corriger ?", d: "Fullphysio : la façon de courir ne prédit pas le SBIT. Mais sa diapositive de reprise conseille de contrôler la foulée (cadence, moins d'overstriding). Ta fiche propose aussi une cadence plus élevée. La technique peut servir à la reprise sans être la cause." },
+      { t: "Genou plus fléchi à l'attaque ?", d: "Ta fiche conseille, parmi les corrections de technique, un genou plus fléchi à l'attaque. Fullphysio explique que la compression est maximale vers 30° de flexion à chaque appui, et que la technique ne prédit pas le SBIT. Sans trancher, la question mérite d'être posée à ton enseignant." },
+      { t: "Fullphysio se contredit sur les antalgiques", d: "Phase 1 : anti-inflammatoires et infiltrations sont proposés. Chapitre retour à la course : « aucune technique de soulagement symptomatique ou intervention analgésique n'est recommandée ». La diapositive du même chapitre dit pourtant que la modulation symptomatique est « possible, mais avec un effet limité ». Ce n'est cohérent que si l'on sépare bien les deux phases." },
+      { t: "Rang de fréquence incohérent dans le module", d: "L'introduction place le SBIT derrière la douleur fémoro-patellaire et la périostite (Kakouris 2021). Le 1er chapitre le met à égalité avec la douleur fémoro-patellaire, aux premières places des pathologies du genou." },
+      { t: "Référence douteuse sur le jogging lent", d: "Fullphysio dit que des études biomécaniques montrent une douleur plus aggravée par le jogging lent, mais cite Mulvad 2018, qui est une étude sur les diagnostics et délais de récupération du coureur, pas une étude biomécanique. Je n'ai pas vérifié l'article : à confirmer." },
+      { t: "Ober : accord entre les deux sources", d: "Ta fiche (« Ober bof ») et Fullphysio (« pas fiable ») disent la même chose : c'est le test de Noble qui compte." }
+    ]
+  };
+  FP.fiches.sp_lombo = {
+    modules: [{ t: "Module « Lombalgie »", url: FPM + "322df8d4-0daf-4941-9bad-d1caf6713740", maj: "24/11/2025 (Romain Blanc) ; lu en entier le 08/12/2026 (33 chapitres : bilan, triage et masterclass drapeaux rouges, examen McKenzie, sacro-iliaque, traitement ; diapositives principales lues)" }],
+    intro: "Le module Fullphysio traite la <b>lombalgie commune</b> en général : il n'est pas propre au sportif, mais il contient des données sur le sportif (facteurs de risque, course, rameurs, hockey). Ses messages clés : la lombalgie est un <b>symptôme</b> multifactoriel, dans <b>85 à 90 %</b> des cas sans structure identifiable ; le <b>triage</b> (drapeaux rouges, bilan neurologique) passe surtout par l'anamnèse ; le bilan cherche un <b>comportement mécanique</b> modifiable (préférence directionnelle, centralisation) et les facteurs psychosociaux ; le traitement repose sur l'<b>éducation</b>, l'<b>exercice</b> (aucun type supérieur aux autres) et une approche <b>multimodale</b>, la thérapie manuelle et les agents physiques n'étant que des adjuvants à court terme.",
+    blocs: [
+      { titre: "1. Définition, classification, épidémiologie", html: `<ul><li>HAS 2019 : douleur entre la charnière thoraco-lombaire et le pli fessier inférieur, avec ou sans douleur radiculaire. Lombalgie <b>commune</b> = sans drapeau rouge (terme préféré à « non spécifique »).</li>
+<li>Durée (HAS) : <b>aiguë</b> moins de 6 semaines, <b>subaiguë</b> 6 à 12 semaines, <b>chronique</b> plus de 12 semaines. « Poussée aiguë » sur fond chronique.</li>
+<li><b>Récidivante</b> : nouvel épisode dans les 12 mois. <b>Récurrente</b> si la douleur revient à 0 entre les pics ; sinon, on parle de chronicisation (fond à 3-5/10 avec des pics à 8/10).</li>
+<li>Classifications citées : O'Sullivan 2005 (contrôle moteur, 3 groupes), Maigne, McKenzie (dérangement réductible ou non, dysfonction, syndrome postural). Les sous-groupes n'ont qu'un niveau de preuve limité face aux approches générales.</li>
+<li>France : 2e motif de consultation chez le médecin traitant ; 1 Français sur 2 en 12 mois ; 84 % au cours de la vie, 6 à 8 % de chronicisation ; 1re cause d'exclusion du travail avant 45 ans ; environ 900 M€ par an.</li>
+<li>Monde : 1re cause d'années vécues avec un handicap ; 628,8 millions de personnes en 2021, pic à 50-54 ans, plus de femmes.</li></ul>` },
+      { titre: "2. Évolution et pronostic", html: `<ul><li>Aiguë : évolution favorable (Wallwork 2024, certitude modérée). De Campos 2023 : durée moyenne 5 jours, 70 % guéris en 1 semaine, 90 % en 6 semaines.</li>
+<li>Mais Itz 2012 : <b>65 %</b> ont encore mal à 1 an. Oliveira 2018 : s'améliorer n'est pas guérir. Les « 6 à 12 semaines » classiques (Fordyce, Spitzer) viennent d'études sur la cicatrisation chez le rongeur.</li>
+<li>Persistante (plus de 12 semaines) : douleur et incapacité restent élevées, mais une amélioration reste possible sur 4 ans (Mihlberg 2024).</li>
+<li><b>Récidive</b> : environ 70 % dans les 12 mois (chapitre pronostic) d'où la prévention secondaire.</li>
+<li>Facteurs de mauvais pronostic : douleur initiale élevée (OR 5,61), peur-évitement (LR+ 2,11), tabac, faible niveau socio-économique (Dunn 2024) ; incapacité, dépression, travail manuel (Giaccone 2025 : 63,1 % de trajectoires persistantes). Nieminen 2021 : surpoids, charges lourdes, postures difficiles, anxiété, coping inadapté.</li>
+<li>Facteur favorable : vouloir reprendre le travail (Hayden 2019). « Quand pensez-vous reprendre ? » sans date = drapeau jaune. Ne pas attendre 0/10 pour reprendre.</li>
+<li>Hernies : 63 à 66 % se résorbent spontanément (séquestrée 96 %, extrusion 70 %, bombement 13 %), surtout dans les 6 premiers mois. Traitement conservateur de 4 à 10 mois avant d'envisager la chirurgie, qui ne fait pas mieux à moyen et long terme (Gugliotta 2016).</li>
+<li>Attentes : informer avec un « optimisme éclairé » (Eklund 2019 : attentes positives = 58 % de chances d'amélioration en plus).</li></ul>` },
+      { titre: "3. Facteurs de risque, dont ceux du sportif", html: `<ul><li>Généraux : antécédent de lombalgie, maladies chroniques, stress, sédentarité, tabac, obésité, contraintes professionnelles, faible niveau d'éducation. Le sexe n'est pas un facteur de risque (HAS).</li>
+<li>Chronicisation (Stevans 2021 : 32 % des aiguës deviennent chroniques) : dépression ou anxiété, obésité, tabac, irradiation dans la jambe, incapacité initiale ; et des traitements inadaptés ou trop tardifs.</li>
+<li><b>Sportif</b> (Wilson 2021) : antécédent de lombalgie, <b>charge excessive ou mal gérée</b>, longue exposition. Hockey sur roller : un SLR genou tendu ≤ 67° prédit la lombalgie (Cejudo 2024). Rameurs : un antécédent multiplie le risque par environ 3 ; âge, sexe, niveau et type de bateau n'interviennent pas (Ze 2025).</li>
+<li>Foss 2012 : les athlètes d'endurance n'ont pas plus de lombalgies ; plus de 550 h d'entraînement par an devient un facteur de risque ; les rameurs ont plus de jours douloureux.</li>
+<li><b>Course</b> : elle protège plutôt le disque. Coureurs de plus de 10 ans et plus de 50 km par semaine : disques plus hauts d'environ 20 % (Mitchell 2020) ; jogging lent vers 2 m/s = fenêtre anabolique (Belavý 2017). Prévalence chez les coureurs 0,7 à 13,6 % contre jusqu'à 58 % dans la population (Maselli 2020). Programme de course fractionnée de 12 semaines possible chez le lombalgique chronique (essai ASTEROID, Neason 2025).</li>
+<li><b>Posture</b> : aucune posture « correcte » ne protège ; mieux vaut varier (Slater 2019). Les postures « contraignantes » ne sont pas causales (Roffey 2010, 70 000 sujets). La durée passée en flexion ne prédit pas la lombalgie (Lagersted-Olsen 2016).</li>
+<li><b>Squat ou dos rond pour soulever</b> : peu de différence (Kingma 2010) ; garder la charge près du corps ; c'est la charge cumulée qui compte, pas la flexion seule (Seidler 2009). L'hygiène posturale ne prévient pas la lombalgie et augmente la kinésiophobie (Kupper 2012). Pour les charges lourdes : technique d'haltérophile.</li>
+<li>Bassin asymétrique : normal. Inégalité de longueur des membres inférieurs chez plus de 90 % des gens (moyenne 5 mm), non pathologique sous 20 mm ; une semelle de correction partielle a soulagé des travailleurs debout (Rannisto 2019).</li>
+<li>Disque : une flexion modérée n'augmente pas la pression (Saraceni 2020) ; les charges modérées sont bénéfiques et l'inactivité favorise la dégénérescence (Maurer 2020) ; la génétique pèse plus que les charges (Twin Spine, Battié 2009).</li></ul>` },
+      { titre: "4. Mécanismes : modèle biopsychosocial, adaptations, système nerveux", html: `<ul><li>Pas de structure identifiable dans environ 90 % des cas. Anomalies d'imagerie fréquentes chez les asymptomatiques (Brinjikji 2014).</li>
+<li>Modèle <b>biopsychosocial</b> (Engel 1977, Waddell 1987 ; O'Sullivan 2016) : facteurs physiques, psychologiques, sociaux, mode de vie, comorbidités. Protecteurs : autoefficacité, coping actif. Délétères : dépression, anxiété, peur (Martinez-Calderon 2020). La kinésiophobie augmente le handicap de 41 % (Trocoli 2016).</li>
+<li>Modèle peur-évitement (Vlaeyen et Linton 2000). <b>Common-Sense Model</b> : le patient se pose 5 questions (qu'est-ce que c'est, la cause, les conséquences, comment la contrôler, combien de temps).</li>
+<li>Adaptations biologiques : en aigu, baisse de section du multifide du côté douloureux (inhibition réflexe) ; en subaigu, infiltration graisseuse ; en chronique, atrophie (multifide, carré des lombes, psoas), plus de fibres de type II, érecteurs hyperactifs, endurance diminuée ; hanche : rotation interne réduite, abducteurs et extenseurs faibles (Pizol 2024).</li>
+<li>Contrôle moteur : le patient oscille entre contrôle « serré » et « lâche » (van Dieën 2019). La dramatisation réduit l'amplitude et augmente le tonus (Christe 2021).</li>
+<li><b>Mythe du « core » faible</b> : aucune relation causale entre faiblesse abdominale et lombalgie (grossesse, post-partum, chirurgie abdominale). Le retard d'activation du transverse (Hodges 1996) est une adaptation protectrice. Stabiliser le rachis ne demande que moins de 1 % de la force maximale (Cholewicki 1997). Les lombalgiques co-contractent trop, ce qui rigidifie et comprime : l'objectif est un contrôle <b>souple et confiant</b>.</li>
+<li>Système nerveux central : sensibilisation centrale (implication encore floue), réorganisation du cortex moteur des paravertébraux (Schabrun 2017), glissement vers les zones émotionnelles avec la durée.</li></ul>` },
+      { titre: "5. Examen subjectif et type de douleur", html: `<ul><li>Premier entretien de 30 à 45 min. But : trouver un <b>comportement mécanique</b> (facteurs modifiables) et réduire la douleur d'abord. Demander des exemples concrets (« mal en se penchant » : pour mettre une chaussette ? sortir de la voiture ?).</li>
+<li>Âge (Custers 2024) : jeune → plutôt discogénique ; arthrose après 45 ans ; sténose plus tard.</li>
+<li>Questionnaires en salle d'attente : Örebro, PSFS.</li>
+<li>Mécanismes (Fishbain 2014) :<ul><li>Déficit neurologique sans douleur de jambe : radiculopathie ; une aggravation vésicale ou intestinale est une urgence.</li>
+<li>Ni douleur de jambe ni déficit : douleur <b>nociceptive</b> (90 % des lombalgies communes) ou mixte.</li>
+<li>Douleur de jambe sans déficit : <b>mécanosensibilité</b> neurale (DN4 négatif, test de tension positif), douleur <b>radiculaire</b> (DN4 positif, électrique, sous le genou ; environ 90 % des hernies symptomatiques) ou douleur <b>projetée</b> (sourde, diffuse, change avec les mouvements répétés).</li>
+<li>À exclure : TVP, méralgie paresthésique, syndrome fessier profond, hanche, sacro-iliaque, nerfs cluniaux, artériopathie, viscéral.</li></ul></li>
+<li>Douleur <b>nociplastique</b> : règle de Nijs (pas neuropathique, disproportionnée, distribution diffuse ou hypersensibilité) mais aucun test spécifique (van Griensven 2020) ; CSI ; tests sensoriels simples (monofilament, cure-dent, glaçon, pression du doigt).</li>
+<li>Douleur <b>neuropathique</b> : DN4 (positif à partir de 4/10).</li></ul>` },
+      { titre: "6. Drapeaux rouges et triage (masterclass)", html: `<ul><li>Le triage concerne tous les patients, même adressés par un médecin. Les kinés trient aussi bien que les chirurgiens orthopédistes. Réévaluer à chaque séance ; un patient qui revient après 6 mois est un nouveau patient.</li>
+<li>Pathologies graves : <b>fracture vertébrale</b> (la plus fréquente : 0,7 à 4,5 % ; 20 % des femmes de plus de 70 ans), métastases (0,7 % au plus ; poumon, prostate, sein, rein, thyroïde), queue de cheval (0,04 %), spondylarthrite (0,1 à 1 %), infection (0,2 à 0,4 pour 100 000).</li>
+<li>Un drapeau rouge seul a peu de valeur (Henschke 2009) : un cancer du sein il y a 5 ans seul, non ; avec perte de poids et douleur nocturne, oui.</li>
+<li><b>Sizer 2007</b> :<ul><li>Catégorie 1, urgence : sang dans les crachats, perte de connaissance, déficit neurologique progressif inexpliqué, masse abdominale battante, anesthésie en selle.</li>
+<li>Catégorie 2, à approfondir : plus de 50 ans, clonus, fièvre, VS élevée, trouble de la marche, traumatisme récent, corticoïdes prolongés, arrêt de travail long, perte de 5 à 10 % du poids en 3 à 6 mois, antécédent de cancer.</li>
+<li>Catégorie 3, bilan neurologique : réflexes anormaux, signes radiculaires bi- ou multilatéraux, douleurs référées inexpliquées, faiblesse inexpliquée.</li></ul></li>
+<li><b>Thermomètre</b> (Finucane 2020) : vert = traiter ; jaune = traiter et surveiller ; orange = réorientation urgente (médecin dans la semaine, ne pas traiter) ; rouge = immédiat (SAMU si besoin). « Si vous avez un doute, c'est qu'il n'y a pas de doute » ; réorienter n'est pas arrêter le suivi.</li>
+<li>Cas 1 : douleurs bilatérales croissantes des jambes et épisode d'incontinence il y a quelques semaines → <b>orange</b> : IRM en urgence et <b>filet de sécurité</b> (« si un nouvel épisode survient, allez aux urgences »). Rouge si l'incontinence était présente.</li>
+<li>Cas 2 : femme de 60 ans, charge lourde il y a 3 semaines, mieux sous paracétamol, ménopause à 35 ans, 20 cigarettes par jour → jaune ou orange léger : traiter, surveiller, filet de sécurité. Penser aux règles tardives, à l'ablation des ovaires.</li>
+<li><b>Queue de cheval</b> : questions sur le périnée, la sensibilité pendant les rapports, les urines et les selles ; chirurgie idéalement avant 6 h.</li>
+<li><b>Spondylarthrite</b> : douleur fessière nocturne, mieux à l'exercice, début insidieux avant 45 ans, raideur matinale d'environ 30 min. NICE 2017 : rhumatologue si 4 signes sur 7 (début avant 35 ans, réveil en 2e partie de nuit, fesse, mieux au mouvement, mieux en 48 h sous AINS, parent atteint, arthrite).</li>
+<li>Fracture : règle de <b>Henschke</b> (plus de 70 ans, corticoïdes prolongés, traumatisme important) : l'absence des 3 l'élimine.</li>
+<li>Catégories VIT-N-VIT : vasculaire, inflammatoire, traumatique, neurologique, viscéral, infectieux, tumoral. Dire au médecin : « je suspecte une atteinte neurologique car… ».</li></ul>` },
+      { titre: "7. Bilan neurologique", html: `<ul><li><b>Motoneurone supérieur</b> : Babinski (LR+ environ 4, LR- 0,7 : positif = très suspect, négatif peu rassurant), Hoffmann (cervical), clonus, hyperréflexie (réflexe déclenché en dehors du tendon).</li>
+<li><b>Réflexes</b> : rotulien L3-L4, ischio-jambiers ou court extenseur des orteils L5, achilléen L5-S1. Hypo = périphérique ; vif ou hyper = central. 35 % des plus de 60 ans n'ont plus d'achilléen (Bender 2022) ; une vieille hernie peut l'avoir aboli.</li>
+<li><b>Dermatomes</b> (Bender 2022) : 2 cercles sur la cuisse, 2 sur le mollet, tout le pied, puis exploration en étoile ; distinguer radiculaire et tronculaire. Tester 4 sensibilités : vibration et toucher léger (grosses fibres), chaud-froid et piqûre (petites fibres, atteintes en premier ; l'EMG ne les teste pas). Quantifier : diapason gradué, monofilaments, Neurotips.</li>
+<li><b>Myotomes</b> : tenir la contraction au moins <b>5 secondes</b> (c'est la fatigabilité qui révèle le déficit), coter en MRC. Hancock 2011 : L2 psoas, adducteurs ; L3 quadriceps, adducteurs ; L4 tibial antérieur, quadriceps ; L5 long extenseur de l'hallux, moyen fessier, fibulaires ; S1 triceps sural, grand fessier, fibulaires, ischio-jambiers.</li>
+<li>Examen de base (chapitre examen physique) : pointe des pieds 5 s (S1), marche sur les talons (L5), flexion de hanche tenue 5 s (L1), extension du genou (L3), flexion dorsale (L4), extension de l'hallux (L5), flexion des orteils (S2).</li></ul>` },
+      { titre: "8. Examen physique et règle de prédiction (Hidalgo)", html: `<ul><li>Observer assis (agitation, appui, respiration, poing serré), le passage assis-debout (mains sur les cuisses, apnée, décharge), debout torse nu, la marche ; flexion « pour ramasser au sol » : raideur ou douleur ?</li>
+<li>Ramasser un poids 10 fois (difficulté sur 10), puis refaire détendu, dos rond : le poids paraît plus léger. Le dos est fait pour plier.</li>
+<li><b>Règle de Hidalgo 2014</b> (lombalgie mécanique non spécifique), 3 critères :<ol><li>Mouvements actifs : simples, puis répétés 10 fois, puis tenus 10 s, puis avec surpression ; positif si douleur à 5/10. Mouvements aberrants : instability catch, arc douloureux au retour, signe de Gowers, rythme lombo-pelvien inversé.</li>
+<li>Mobilisations passives en décubitus ventral (PA, UPA, latérales) : positif si douleur ≥ 5/10 sur 2 segments <b>adjacents</b>.</li>
+<li>Combiner : placer le patient dans la direction douloureuse, puis retester ; si la douleur diminue, c'est une préférence directionnelle.</li></ol></li>
+<li>Mouvements aberrants : tester la sacro-iliaque (ASLR avec ou sans compression des crêtes iliaques) ; prone instability test après un PA positif → stabilisation et contrôle moteur.</li></ul>` },
+      { titre: "9. Examen McKenzie (MDT)", html: `<ul><li>Mesures de référence de la douleur et de la fonction à chaque séance. Suivre la <b>localisation</b> plus que l'intensité.</li>
+<li><b>Centralisation</b> = bon pronostic ; périphérisation à éviter ; absence de centralisation = mauvais pronostic (Werneke 1999).</li>
+<li><b>Préférence directionnelle</b> : amélioration rapide, durable, reproductible ; seulement en cas de dérangement. Pour une douleur discogénique : spécificité 94 %, sensibilité 47 %, LR+ 7,65 (Deneuville 2025) : ce n'est pas un test de dépistage.</li>
+<li><b>Feux tricolores</b> : vert = diminue, abolit ou centralise ; rouge = aggrave ou périphérise (changer de direction ou arrêter) ; orange = rien ne change (plus de répétitions, surpression).</li>
+<li>Distance doigts-sol fiable et liée à l'incapacité ; flexion-extension saine en 5 s contre 8 s chez le douloureux (Magnusson 1998).</li>
+<li>Dérangement : perte d'amplitude globale, vite améliorée ; dysfonction : limitation localisée, chronique, lente ; postural : pas de perte. Déformation bloquée (cyphose, déviation latérale) = dérangement.</li>
+<li>Douleur chronique : test sur 24 h, accepter une légère aggravation initiale, viser la fonction.</li></ul>` },
+      { titre: "10. Tests spéciaux : ce qu'ils valent", html: `<ul><li>Pas de gold standard. Blocs anesthésiques : en aigu, environ <b>75 %</b> des douleurs sont articulaires (disque, facettes, sacro-iliaque), environ 50 % en chronique.</li>
+<li>Disque : la centralisation a le meilleur LR+ (Reiman 2011), environ 10 répétitions.</li>
+<li>Facettes : aucun test ne les confirme. Cluster de Laslett 2006 (plus de 50 ans, douleur paraspinale, soulagée en marchant, soulagée assis, extension-rotation positive obligatoire) : ne suffit pas pour les incriminer, mais une extension-rotation négative permet de les <b>exclure</b>.</li>
+<li>« Instabilité » : signe d'appréhension, instability catch, painful catch, prone instability test ; isolés peu utiles, cluster de 3 : LR+ 5,8 (Areeudomwong 2020).</li>
+<li>Endurance : Biering-Sørensen fiable mais normes établies chez des hommes jeunes sains (Vera-Garcia 2019) ; le prone double SLR est plus sensible et spécifique.</li>
+<li>Luomajoki 2008 : 6 tests de contrôle du mouvement (waiter's bow, bascule du bassin, appui unipodal, extension du genou assis, recul du bassin à 4 pattes, flexion du genou en procubitus) ; 2 positifs ou plus = trouble du contrôle ; fiables même chez des étudiants.</li>
+<li>Hernie : SLR (sensibilité surestimée) ; Léri (prone knee bend) : sensibilité 50 %, spécificité 100 %. Il faut reproduire les symptômes, pas seulement une amplitude réduite (Shacklock 2005).</li>
+<li>Sténose : cluster de Cook (plus de 48 ans, symptômes bilatéraux, jambe plus que dos, douleur à la marche, soulagée assis) ; test de tolérance en flexion, marche en pente.</li>
+<li>Spondylolisthésis : test d'extension lombaire passive (meilleures valeurs, Alqarni 2011).</li>
+<li>Piriforme : 6,3 % des lombosciatiques ; FAIR.</li></ul>` },
+      { titre: "11. Sacro-iliaque", html: `<ul><li>15 à 30 % des lombalgies (jusqu'à 62 %) ; plus fréquente chez la femme, après une arthrodèse lombaire, et après un traumatisme (jusqu'à 88 % : sport, chute sur les fesses, sports asymétriques comme tennis, golf, judo).</li>
+<li>Douleur surtout unilatérale : fesse (94 %), lombaire basse (72 %), cuisse postérieure (50 %), parfois jusqu'au pied.</li>
+<li>Aggravée par : escaliers, course en côte et en descente, réceptions de sauts, coucher sur le côté, position assise ou debout prolongée, appui sur le côté atteint, se retourner au lit.</li>
+<li>Finger test de Fortin (un doigt à 1 cm sous et en dedans de l'EIPS) : sensibilité 71 %, spécificité 47 %.</li>
+<li>Tests de <b>mobilité</b> (Gillet, stork, flexion debout ou assise, Downing) : peu fiables, non corrélés au bloc anesthésique. Préférer la <b>provocation</b>.</li>
+<li><b>Cluster de Laslett</b> : distraction, compression, thigh thrust, Gaenslen, sacral thrust ; seule la douleur habituelle compte ; ≥ 3 sur 5 : sensibilité 91 %, spécificité 78 % (87 % sans centralisation). Gaenslen donne des faux positifs (hanche, quadriceps).</li>
+<li>Stabilité : ASLR avec ou sans compression du bassin.</li></ul>` },
+      { titre: "12. Questionnaires psychosociaux et imagerie", html: `<ul><li>Drapeaux jaunes (dramatisation, kinésiophobie, autoefficacité, stress, croyances), bleus (perception du travail), noirs (travail, système), orange (psychiatrique).</li>
+<li>Ordre conseillé : <b>STarT Back</b> d'abord, puis TSK-11, PCS (au-dessus de 25 = dramatisation élevée), CSQ révisé, PSEQ (au-dessus de 40/60 = meilleur retour au travail) ; Örebro (au-dessus de 71 = risque modéré, de 106 = élevé). Aussi FABQ, EIFEL, PSQI (sommeil), AUDIT (alcool).</li>
+<li>L'évaluation est déjà un traitement : elle réduit la dramatisation et augmente la mobilité à court terme (Louw 2021).</li>
+<li>Imagerie (Hall 2021) : radio si risque majeur de fracture ; radio et IRM si suspicion de tumeur ou d'infection ; IRM si queue de cheval ou déficit grave, ou si sciatique ou sténose candidate à la chirurgie. Les signes dégénératifs sont « les rides et les cheveux blancs » du dos.</li></ul>` },
+      { titre: "13. Recommandations de traitement (après 2020)", html: `<ul><li><b>Toujours</b> : éducation et conseil de rester actif, sans repos au lit (forte, aigu et chronique).</li>
+<li><b>Exercice</b> : forte recommandation en chronique ; en aigu, rester actif suffit (Cochrane 2023 : pas de bénéfice net d'un programme structuré). Cochrane 2021 en chronique : douleur −15/100, fonction −7/100.</li>
+<li>TCC : chronique, surtout avec des facteurs psychosociaux. Pleine conscience, relaxation : chronique. Rééducation <b>multidisciplinaire</b> : forte pour les chroniques complexes.</li>
+<li>Adjuvants faibles et à court terme : thérapie manuelle (jamais seule), massage, acupuncture (changement par rapport à NICE 2016), yoga.</li>
+<li><b>Non recommandés</b> : TENS en routine, ultrasons, ondes courtes, tractions, taping comme traitement.</li>
+<li>Sommeil : 7 à 9 h ; TCC de l'insomnie améliore le sommeil sans réduire davantage la douleur (Malfliet 2024).</li>
+<li>Médicaments : paracétamol = placebo ; AINS : court terme en chronique, pas dans la radiculopathie ; opioïdes : court terme seulement. Chirurgie seulement si sciatique, échec du conservateur et imagerie concordante, ou atteinte neurologique majeure.</li>
+<li>Arrêt de travail le plus court possible.</li></ul>` },
+      { titre: "14. Éducation thérapeutique", html: `<ul><li>Croyance fréquente : il faut bouger, mais le dos est fragile. Seuls 50 % pensent que l'exercice soigne (Christe 2021).</li>
+<li>But : que le patient se sente en <b>sécurité</b> pour augmenter ses activités, pas qu'il en sache plus. Toujours dans un programme actif (George 2021), sauf dramatisation ou kinésiophobie marquées.</li>
+<li>Questions de Bunzli 2017 : « Pouvez-vous décrire la douleur avec vos mots ? Savez-vous ce qui la cause ? Pensez-vous la contrôler ? Combien de temps va-t-elle durer ? Que faites-vous quand elle arrive ? »</li>
+<li>Thèmes (Kjaer 2018), sans tout centrer sur la biologie.</li>
+<li>Formulations : éviter « cette manipulation remet en place » ; dire « cette technique va vous aider à bouger plus librement ». À l'exercice : « si ça tire un peu, le tissu est stimulé, ce n'est pas dangereux ».</li>
+<li>Patient très évitant : ne pas centrer sur l'anatomie (George 2003), pas de journal quotidien de la douleur, viser la condition physique (McGill 2021).</li></ul>` },
+      { titre: "15. Exercice : principes et choix", html: `<ul><li>Charge et risque suivent une <b>courbe en U</b> (McGill 2021) : trop peu fragilise, trop blesse. Progresser lentement : la contrainte et le temps permettent l'adaptation.</li>
+<li>La force seule ne prédit pas la lombalgie (Sørensen 1984) ; l'endurance serait protectrice. Mais la pyramide de prévention de Meakins met la force et la gestion de la charge à la base.</li>
+<li><b>Treatment-Based Classification</b> (Alrwaily 2016) : modulation des symptômes (douleur forte et fluctuante : préférence directionnelle, exposition graduée) ; contrôle du mouvement ; optimisation fonctionnelle (douleur seulement après les efforts intenses). Le patient peut changer de catégorie. Utile surtout en aigu, sciatique et sténose (Bastos 2022, preuve faible).</li>
+<li>Un soulagement en séance ne prédit pas l'évolution (Lehman 2018) : isométrique environ 40 min, manipulation moins de 10 min. Il sert à faire bouger.</li>
+<li>Choisir un exercice comme un « sandwich » : 1) le type (mouvement exposant, renforcement, aérobie, geste qui reproduit l'activité) ; 2) le dosage (« stimuler sans irriter » : douleur légère à modérée, stable, pas aggravée après ; ou rester sans douleur si le patient est très inquiet ; ou fatiguer avec RPE, CR-10, RIR) ; 3) une éducation cohérente.</li>
+<li>Douleur tolérée : meilleurs résultats à court terme que l'exercice strictement sans douleur (Smith 2017).</li>
+<li>Aucun exercice n'est supérieur : core stability = exercices généraux (Hayden 2021, Viderman 2025). Pilates, renforcement, aérobie et contrôle moteur pour la douleur ; renforcement et contrôle moteur pour la fonction ; résistance et aérobie pour la santé mentale (Owen 2020). Choisir ce que le patient fera.</li>
+<li>George 2021 : en aigu, activation des muscles du tronc (et renforcement-endurance si douleur de jambe) ; en chronique, renforcement, endurance, aérobie, aquatique, multimodal.</li>
+<li>Hanche : renforcement ou étirement en plus du dos = mieux à court terme seulement (Ceballos-Laita 2023) ; utile au début chez les très douloureux.</li>
+<li>Haute intensité (HIT) : moins de symptômes de sensibilisation centrale à 6 mois (Verbrugghe 2023).</li>
+<li>Sensibilisation centrale : 3 séances par semaine, en groupe mais individualisées, ludiques, double tâche, devoirs à la maison.</li>
+<li>Autoefficacité (Gilanyi 2024) : réussite, exemple des autres, retours positifs, état émotionnel.</li></ul>` },
+      { titre: "16. Exercice : contrôle du mouvement, structure, neurodynamique, aérobie", html: `<ul><li><b>Contrôle du mouvement</b> (Luomajoki 2018) : changer le schéma par l'apprentissage, à la maison, environ 10 répétitions 2 à 3 fois par jour. Mieux que des exercices génériques s'il existe un trouble du contrôle. Il agit sans doute en changeant la perception du mouvement (Wernli 2020).</li>
+<li>3 niveaux (Aasa 2015) : 1) contrôler le rachis lombaire dans différentes positions et dissocier lombes et bassin ; 2) faire les mouvements douloureux en y prêtant attention, jusqu'à pleine amplitude ; 3) contrôler les mouvements des tâches quotidiennes douloureuses.</li>
+<li>Inhibition : exercices cognitifs plus efficaces que l'extension pure pour activer le multifide (Tsao 2010 : contraction légère à 5 %, 10 s, respiration libre).</li>
+<li>Masse musculaire : dynamique mieux que statique (Danneels 2001) : kick back ou extensions au banc, 70 % de 1RM, 15 à 18 répétitions jusqu'à la fatigue.</li>
+<li>Effet anti-inflammatoire : grandes masses musculaires, intensité au moins modérée, concentrique, durée ; intervalles de 30 s à 85 % de VO2max avec 1 à 5 min de récupération.</li>
+<li><b>Mobilisation neurale</b> : utile à court terme dans les douleurs radiculaires (Peacock 2023). Baptista 2024 : la mise en <b>tension</b> (slump stretching, 3 à 5 × 30 s, 6 à 12 séances) fait mieux que le glissement dans la lombalgie ; mais en cas de douleur neuropathique, le <b>glissement</b> est plus prudent (risque de flambée).</li>
+<li><b>Aérobie</b> : aussi efficace que le renforcement (Grooten 2022). Aquatique si douleur forte ou surpoids. Dosage : au moins 3 séances par semaine (jusqu'à 5), de 20 min vers 30 à 45 min, 150 min par semaine, 8 à 12 semaines, intensité modérée (50-70 % de FC max, on peut parler, Borg 12-14).</li>
+<li>Progresser un paramètre à la fois, la durée avant l'intensité. <b>Pacing</b> : si la douleur monte de plus de 2 points ou persiste le lendemain, c'était trop. Sédentaire : 1 min de course pour 3 min de marche.</li>
+<li>Radiculalgie sévère : éviter le rebond de la course, préférer vélo ou piscine.</li></ul>` },
+      { titre: "17. Traitement McKenzie (MDT)", html: `<ul><li>4 phases : <b>réduire</b> le dérangement (exercice dans la préférence directionnelle plusieurs fois par jour) ; <b>maintenir</b> la réduction (éviter temporairement la direction aggravante, garder la lordose assis si la préférence est l'extension) ; <b>restaurer</b> la fonction (réintroduire la direction opposée, mobilité, renforcement) ; <b>prévenir</b> les récidives (reconnaître les premiers signes, appliquer la stratégie).</li>
+<li>Éviter la kinésiophobie : les positions ne sont pas interdites, seulement évitées un temps (métaphore de la coupure au doigt).</li>
+<li>Progression des forces : d'abord le patient (statique puis dynamique), puis le clinicien ; progresser seulement si les symptômes sont inchangés.</li>
+<li>Exercices en extension : décubitus ventral 5 à 10 min ; sur les coudes environ 5 min ; extension couchée bras tendus (press-up) 10 à 15 répétitions, la plus efficace dans le dérangement postérieur ; extension debout, mains au bas du dos, 10 à 15 fois après une position assise prolongée. En moyenne 10 à 15 répétitions, 4 à 5 séries par jour.</li>
+<li>Preuves : en aigu ou subaigu, pas plus efficace que des soins minimaux (Cochrane 2023), mais sûr. En chronique avec préférence directionnelle et thérapeute certifié : douleur −1,1/10 à court terme, mieux que les exercices classiques et les soins minimaux, équivalent à la thérapie manuelle (Hennemann 2025). Aussi efficace que la stabilisation ou le Pilates (Halliday 2020, Jiang 2024).</li></ul>` },
+      { titre: "18. Thérapie manuelle, agents physiques, autres", html: `<ul><li><b>Thérapie manuelle</b> : soulagement rapide mais transitoire (il diminue dès 10 min) ; pas mieux que l'exercice à long terme ; la manipulation ne fait pas mieux qu'un placebo actif, et l'endroit manipulé ne change rien. Mécanismes : attention, modulation sensorielle, toucher. L'utiliser pour ouvrir une fenêtre de mouvement. 70 à 80 % de l'effet de certaines techniques est non spécifique (Ezzatvar 2024).</li>
+<li><b>TENS</b> : pas en routine. Inhibition musculaire (Konishi 2017) : 150 Hz, 150 µs, 10 min, intensité maximale confortable sans contraction. Wolfe 2024 : intérêt si personnalisé et intégré à un programme actif.</li>
+<li><b>Dry needling</b> : effet antalgique à court terme, en complément, sans effet sur le handicap (Lara-Palomo 2023, Chys 2023).</li>
+<li><b>Support lombaire</b> : serviette roulée au bas du dos assis ; en voiture, incliner le dossier en arrière. Surtout en aigu, et seulement sans risque de kinésiophobie.</li>
+<li><b>Réalité virtuelle</b> : non immersive (écrans, consoles) très efficace sur la douleur lombaire chronique (Lo 2024) ; agit par distraction mais aussi sur la composante affective.</li>
+<li><b>Multimodal</b> : l'intervention qui combine aspects cognitifs, comportementaux et physiques est la plus efficace (Herrero 2024) ; feedback, motivation et suivi sont essentiels.</li>
+<li>Prévention : l'exercice réduit le risque de 33 % (27 % avec éducation), 2 à 3 séances par semaine (Shiri 2018). 45 à 70 % des patients n'adhèrent pas à leurs exercices (Koppenaal 2022) : entretien motivationnel.</li></ul>` }
+    ],
+    objectifs: [
+      { cat: "edu", obj: "Lombalgie : rassurer et expliquer", phase: "Dès la 1re séance, à chaque séance",
+        plan: ["Expliquer que la lombalgie commune est bénigne et que le dos est robuste", "Rester actif, pas de repos au lit, arrêt de travail le plus court possible", "Répondre aux 5 questions du patient (Common-Sense Model) avec ses mots", "Imagerie inutile sans drapeau rouge : les signes dégénératifs sont normaux", "Éducation toujours associée à un traitement actif"],
+        tests: ["STarT Back", "Örebro", "TSK", "PCS", "PSEQ", "FABQ"],
+        exos: {} },
+      { cat: "douleur", obj: "Lombalgie : trier et sécuriser", phase: "1re séance puis à chaque séance",
+        plan: ["Chercher les drapeaux rouges à l'anamnèse (Sizer, VIT-N-VIT)", "Situer le patient sur le thermomètre : vert, jaune, orange, rouge", "Donner un filet de sécurité clair", "Réorienter n'est pas arrêter le suivi"],
+        tests: ["Bilan neurologique : réflexes, dermatomes, myotomes tenus 5 s", "Babinski, clonus, hyperréflexie", "Questions sur la queue de cheval", "Règle de Henschke (fracture)"],
+        exos: {} },
+      { cat: "douleur", obj: "Lombalgie : réduire le dérangement (préférence directionnelle)", phase: "Dérangement avec préférence directionnelle",
+        plan: ["Trouver la direction qui diminue ou centralise la douleur (feux tricolores)", "Répéter l'exercice dans cette direction plusieurs fois par jour", "Éviter temporairement la direction aggravante, sans l'interdire", "Puis réintroduire la direction opposée et prévenir les récidives"],
+        tests: ["Examen McKenzie : mouvements répétés, centralisation", "Règle de Hidalgo : mouvements actifs puis passifs combinés", "Distance doigts-sol"],
+        exos: { 1: ["Décubitus ventral 5 à 10 min", "Extension sur les coudes environ 5 min"], 2: ["Extension couchée bras tendus (press-up), 10 à 15 répétitions, 4 à 5 séries par jour", "Extension debout, mains au bas du dos, 10 à 15 fois après une position assise"], 3: ["Surpression avec une sangle ou un aidant", "Réintroduire progressivement la flexion (phase de restauration)"] } },
+      { cat: "douleur", obj: "Lombalgie très irritable : moduler la douleur", phase: "Douleur forte et fluctuante, peur de bouger",
+        plan: ["Travailler sous le seuil douloureux pour désensibiliser", "Exposition graduée, d'abord imaginée puis réelle", "Thérapie manuelle seulement pour ouvrir une fenêtre de mouvement, puis faire bouger", "Aérobie léger dès que possible (marche, vélo sans résistance)", "Support lombaire assis si pas de risque de kinésiophobie"],
+        tests: ["EVA et localisation", "Tests sensoriels : monofilament, piqûre, froid", "Questionnaires de peur (TSK, PCS)"],
+        exos: { 1: ["Décubitus dorsal, genoux fléchis : imaginer une flexion du dos, avec une expiration lente"], 2: ["Ramener un genou vers la poitrine, puis l'autre, puis les deux", "Balancement doux des genoux vers le haut et vers le bas"], 3: ["Bascules du bassin en petite amplitude, talons poussant sur la table"] } },
+      { cat: "neuro", obj: "Lombalgie : améliorer le contrôle du mouvement", phase: "Trouble du contrôle du mouvement",
+        plan: ["Changer le schéma de mouvement par l'apprentissage (physique et cognitif)", "Exercices à la maison, environ 10 répétitions 2 à 3 fois par jour", "Viser un contrôle souple et confiant, pas plus de rigidité", "Progresser selon les 3 niveaux d'Aasa"],
+        tests: ["6 tests de Luomajoki (waiter's bow…)", "Mouvements aberrants (instability catch, Gowers)", "Prone instability test", "ASLR"],
+        exos: { 1: ["Contrôler la position du rachis lombaire couché, à genoux, à 4 pattes, assis et debout", "Dissocier le bassin et les lombes"], 2: ["Faire les mouvements douloureux en prêtant attention aux activations, jusqu'à pleine amplitude"], 3: ["Contrôler les mouvements dynamiques des tâches quotidiennes ou du geste sportif douloureux"] } },
+      { cat: "force", obj: "Lombalgie : renforcer et reconditionner", phase: "Douleur stable, contrôle acquis",
+        plan: ["Aucun type d'exercice n'est supérieur : choisir celui que le patient fera", "« Stimuler sans irriter » : douleur légère à modérée, stable, non aggravée après", "Progressivité (courbe en U de la charge)", "Associer la hanche au début chez les très douloureux"],
+        tests: ["Biering-Sørensen ou prone double SLR (endurance)", "Ramasser un poids 10 fois (difficulté sur 10)", "PSFS"],
+        exos: { 1: ["Lever de chaise répété, pieds décalés", "Renforcement de la hanche"], 2: ["Squat ou mouvement exposant lié à la plainte, douleur ≤ 3/10 stable", "Kick back ou extensions au banc à 70 % de 1RM, 15 à 18 répétitions jusqu'à la fatigue"], 3: ["Charges lourdes progressives avec une technique d'haltérophile", "Haute intensité (HIT)"] } },
+      { cat: "neuro", obj: "Douleur de jambe : mobilisation neurale", phase: "Douleur radiculaire ou mécanosensibilité neurale",
+        plan: ["Intégrer la mobilisation neurale à un programme multimodal (6 à 12 séances)", "Glissement si douleur neuropathique (risque de flambée en tension)", "Mise en tension (slump stretching) sinon", "Surveiller la localisation : pas de périphérisation"],
+        tests: ["SLR (Lasègue)", "Slump", "Léri (prone knee bend)", "DN4", "Bilan neurologique"],
+        exos: { 1: ["Techniques de glissement neural"], 2: ["Slump stretching : 3 à 5 répétitions de 30 s"], 3: ["Mobilisation neurale intégrée aux exercices actifs"] } },
+      { cat: "course", obj: "Lombalgie : reprendre l'aérobie et la course", phase: "Dès l'aigu (léger) puis progressivement",
+        plan: ["La course ne détériore pas le disque : elle le protège plutôt", "Au moins 3 séances par semaine, de 20 vers 30-45 min, 150 min par semaine, 8 à 12 semaines", "Intensité modérée : on peut parler (Borg 12-14)", "Un seul paramètre à la fois, la durée avant l'intensité", "Pacing : +2 points de douleur ou douleur le lendemain = trop", "Radiculalgie sévère : vélo ou piscine plutôt que course"],
+        tests: ["Talk test, Borg", "EVA pendant, après et le lendemain"],
+        exos: { 1: ["Marche quotidienne", "Vélo sans résistance", "Exercice aquatique"], 2: ["1 min de course pour 3 min de marche", "20 puis 30 à 45 min d'aérobie modéré"], 3: ["Intervalles de 30 s à 85 % de VO2max, 1 à 5 min de récupération", "Programme de course fractionnée sur 12 semaines"] } },
+      { cat: "rts", obj: "Retour au sport et prévention des récidives", phase: "Fin de prise en charge",
+        plan: ["Environ 70 % de récidive dans l'année : prévention secondaire", "Gérer la charge : antécédent et charge mal gérée = principaux facteurs du sportif", "Exercice 2 à 3 fois par semaine (risque −33 %)", "Autogestion : reconnaître les premiers signes et appliquer la stratégie", "Renforcer l'autoefficacité"],
+        tests: ["PSEQ", "SLR genou tendu (hockeyeur : ≤ 67° = risque)", "Suivi de la charge d'entraînement"],
+        exos: { 3: ["Maintenir 2 à 3 séances par semaine : renforcement avec étirements ou aérobie"] } }
+    ],
+    remarques: [
+      { t: "Le module n'est pas propre au sportif", d: "Fullphysio n'a pas de module « lombalgie du sportif » : cette fiche vient du module général « Lombalgie ». Les données sportives sont surtout dans le chapitre facteurs de risque (Wilson 2021, rameurs, hockey, coureurs)." },
+      { t: "Iliopsoas : existe-t-il ou non ?", d: "Le chapitre anatomie dit qu'« il n'existe pas de muscle iliopsoas » (Santaguida 1995), puis quelques lignes plus loin que « l'iliopsoas agit en synergie avec le diaphragme ». Le chapitre sacro-iliaque cite aussi l'« iliopsoas » parmi les faux positifs du Gaenslen." },
+      { t: "Test de Gillet : utile ou pas ?", d: "Le chapitre facteurs de risque dit que plusieurs études montrent l'intérêt du test de Gillet. Le chapitre sacro-iliaque dit que les tests de mobilité (Gillet, stork, flexion debout) ne sont pas fiables. Ta fiche OTR utilise TFD, TFA, Gillet et Downing pour la « dysfonction » : pour Fullphysio, seuls les tests de provocation valent." },
+      { t: "90 % sans structure, ou 75 % articulaires ?", d: "Plusieurs chapitres disent que 85 à 90 % des lombalgies n'ont pas de structure identifiable. Le chapitre tests spéciaux dit qu'en aigu environ 75 % sont articulaires (disque, facettes, sacro-iliaque) selon les blocs anesthésiques, et 50 % en chronique. Les deux chiffres ne mesurent pas la même chose (imagerie contre blocs), mais le module ne l'explique pas. Ta fiche sport donne encore d'autres chiffres (colonne antérieure 40 à 60 %, racine 10 %…)." },
+      { t: "« Instabilité » : à réserver ou pas ?", d: "Le chapitre mécanismes dit que le terme instabilité est péjoratif et doit être réservé aux fractures et au spondylolisthésis. Les chapitres bilan parlent pourtant de tests d'« instabilité » (prone instability test, instability catch). Ta fiche OTR parle aussi d'« instabilité lombo-pelvienne »." },
+      { t: "Récidive : 33 % ou 70 % ?", d: "Les chapitres classification et biopsychosocial parlent de 33 % de récidive dans l'année ; le chapitre pronostic, d'environ 70 % dans les 12 mois. Ta fiche OTR définit la récurrence avec au moins 2 mois sans douleur entre deux épisodes ; Fullphysio la définit par un retour à 0 entre les pics." },
+      { t: "Guérison rapide ou douleur persistante ?", d: "Le module cite de Campos 2023 (90 % guéris en 6 semaines) puis Itz 2012 (65 % ont encore mal à 1 an). Il explique aussi que les 6 à 12 semaines viennent d'études sur le rongeur, tout en gardant ces seuils pour classer aigu, subaigu et chronique." },
+      { t: "Médicaments : le module se contredit", d: "Le chapitre traitement dit que myorelaxants et corticoïdes n'ont pas d'effet et que le paracétamol est un placebo, puis cite Gianola 2021 : myorelaxants et AINS efficaces à court terme en aigu. Ta fiche OTR propose en aigu antalgiques, AINS et myorelaxants." },
+      { t: "Transverse et core : à travailler ou non ?", d: "Le chapitre facteurs de risque conclut que le retard du transverse est une adaptation, qu'activer un muscle profond isolément est illusoire et que le core n'est pas supérieur. Le chapitre exercices cite pourtant Tsao 2010 (activation cognitive du multifide) et George 2021 (activation spécifique du tronc). Ta fiche OTR propose transverse (décubitus, assis, 4 pattes) et gainage : c'est utile comme exercice parmi d'autres, pas comme correction d'un défaut." },
+      { t: "École du dos et hygiène posturale", d: "Ta fiche OTR cite l'école du dos en chronique et ta fiche sport l'école du dos pour la spondylolyse. Fullphysio : l'hygiène posturale ne prévient pas la lombalgie et augmente la kinésiophobie (Kupper 2012), et aucune posture n'est « correcte »." },
+      { t: "Inégalité de longueur des jambes", d: "Chez Jonas (ta fiche sport), des talonnettes pour 0,5 cm ont diminué les douleurs. Fullphysio : plus de 90 % des gens ont une inégalité (5 mm en moyenne), non pathologique sous 20 mm ; une semelle a pourtant soulagé des travailleurs debout. Pas de contradiction stricte : l'effet chez Jonas peut aussi être non spécifique." },
+      { t: "Âge comme drapeau rouge", d: "Ta fiche sport : âge inférieur à 20 ans ou supérieur à 55 ans. Fullphysio (Sizer) : plus de 50 ans en catégorie 2 ; spondylarthrite avant 45 ans (Taurog) ou avant 35 ans (critères NICE) : le module donne deux seuils différents." },
+      { t: "Algorithme de Laslett : compatible", d: "Ta fiche (Ketty) : thigh thrust et distraction d'abord, on s'arrête s'ils sont négatifs. Fullphysio présente le cluster complet (3 tests sur 5). Les deux viennent de Laslett et sont compatibles." },
+      { t: "Fiabilité appelée « validité »", d: "Dans la règle de Hidalgo, un kappa de 0,25 à 0,55 est appelé « validité modérée ». Le kappa mesure la fiabilité, pas la validité." },
+      { t: "Chiffres de Murakami incohérents", d: "Le module dit que « près de 30 sur 46 » patients montrent la sacro-iliaque, mais le détail donne 25 à l'EIPS et 5 aux facettes : ces 5 ne montrent pas la sacro-iliaque." },
+      { t: "Cluster de Cook mal décrit", d: "Le module liste les 5 critères de Cook 2011 sans donner les seuils : selon l'article original, 2 critères ou moins permettent d'exclure la sténose, 4 ou plus de l'inclure. Je n'ai pas relu l'article : à vérifier." },
+      { t: "Common-Sense Model « plus récent » ?", d: "Le module le présente comme un modèle plus récent, apparu dans les années 1960, en citant Diefenbach et Leventhal 1996. La formulation est étrange : ce n'est pas un modèle récent." },
+      { t: "Drapeaux rouges = contre-indications ?", d: "Le chapitre mécanismes dit que les drapeaux rouges sont des contre-indications au traitement manuel. La masterclass est plus nuancée : selon le niveau (vert, jaune), on peut traiter en surveillant." },
+      { t: "Dates de revues incohérentes", d: "« En 2021, plusieurs revues… la première (Owen et al., 2020) ». Le chapitre McKenzie annonce une « méta-analyse de 2024 » puis cite Hennemann et al., 2025." },
+      { t: "McKenzie : parmi les meilleurs ou pas ?", d: "Le chapitre exercices cite Hayden 2021 : McKenzie moins efficace quand le dosage est égal aux autres exercices. Le chapitre MDT cite la même revue : McKenzie parmi les plus efficaces. La nuance du dosage n'est donnée qu'une fois." },
+      { t: "Manipulation : efficace ou placebo ?", d: "Le chapitre thérapie manuelle dit que la manipulation ne fait pas mieux qu'un placebo actif (Rubinstein 2019), puis qu'une grande revue (plus de 35 000 participants) la juge efficace à court terme, mieux que les autres approches passives. Les deux sont compatibles si l'on retient : effet réel mais non spécifique et transitoire." },
+      { t: "Mobilisation neurale : tension ou glissement ?", d: "Baptista 2024 : la tension (slump stretching) fait mieux que le glissement. Le même chapitre rapporte qu'un expert conseille le glissement pour éviter une flambée des douleurs neuropathiques. Retiens : tension si pas de composante neuropathique, glissement sinon." },
+      { t: "Signe d'un résultat inversé", d: "Réalité virtuelle et dramatisation : « SMD = 0,26 [IC −0,48 à −0,04] ». Avec cet intervalle, l'effet est −0,26 : le signe moins a été oublié." },
+      { t: "Intensité aérobie", d: "Le module donne « modéré » à 50-70 % de la FC max avec un Borg de 12-14. Pour l'ACSM, l'intensité modérée correspond plutôt à 64-76 % de la FC max : 50-70 % est léger à modéré. C'est ma remarque, pas celle du module." },
+      { t: "Nombre de recommandations variable", d: "Le chapitre principes compte les directives sur 13 (aigu), 14 (chronique), 11 ou 22 selon les traitements, toutes tirées de Zhou 2024. Les pourcentages ne sont donc pas comparables d'un traitement à l'autre." }
+    ]
+  };
 })(window.MSPFP);
